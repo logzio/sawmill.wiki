@@ -3,7 +3,7 @@
 * algorithm - support "SHA256", "SHA1", "SHA384", "SHA512", "MD5"
 * key
 
-# Example
+### Example
 ```HOCON
 {  
   anonymize: {  
