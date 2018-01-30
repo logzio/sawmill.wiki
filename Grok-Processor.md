@@ -10,9 +10,7 @@
   grok: {
     config: {
       field: "message",
-      patterns: [
-        "^%{WORD:log_level}  ?\\\\[%{TIMESTAMP_ISO8601:timestamp}\\\\] %{NOTSPACE:class}( %{NUMBER:error_code})? %{GREEDYDATA:message}"
-      ],
+      patterns: ["T%{NUMBER:timestamp_hour}"],
       overwrite: [
         "message"
       ]
