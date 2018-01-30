@@ -4,11 +4,11 @@
 * prefix (optional)
 
 ### Example
-```hokon
+```hocon
 {  
-  userAgent:{  
-    config:{  
-      field:"User_Agent"
+  userAgent: {  
+    config: {  
+      field: "User_Agent"
     }
   }
 }
