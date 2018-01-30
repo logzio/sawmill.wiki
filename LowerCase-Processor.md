@@ -2,7 +2,7 @@
 * field
 
 ### Example
-```hokon
+```hocon
 {  
   lowerCase: {  
     config: {  
