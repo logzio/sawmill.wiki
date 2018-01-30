@@ -4,11 +4,11 @@ Can also be used to "replace" a field value - supports "templates"
 * value (required)
 
 ### Example:
-```hokon
+```hocon
 {  
-  addField:{  
-    config:{  
-       path: "timestamp",
+  addField: {  
+    config: {  
+       path: "timestamp"
        value: "{{Date}} {{time}}"
     }
   }
