@@ -13,7 +13,7 @@
         * [Key Value Processor](https://github.com/logzio/sawmill/wiki/Key-Value-Processor)
         * [Remove Field Processor](https://github.com/logzio/sawmill/wiki/Remove-Field-Processor)
         * [Remove Tag Processor](https://github.com/logzio/sawmill/wiki/Remove-Tag-Processor)
-        * Rename Field Processor
+        * [Rename Field Processor](https://github.com/logzio/sawmill/wiki/Rename-Field-Processor)
         * Substitue Processor
         * User Agent Processor
         * Split Processor
