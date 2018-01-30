@@ -8,15 +8,15 @@
 * skipEmptyColumns [boolean - default = false]
 * convert [this is a json object with key:values where the key is the field and the value is the type as specified in the Convert processor] (optional) EG
 
-### Example:
-```hokon
+### Example
+```hocon
 {  
   csv: {  
     config: {  
-      field: "message",
-      separator: "\t",
-      columns: ["Shipment", "OrderDT", "PrintDT", "ShipDT", "Commitment", "DelvDate"],
-      skipEmptyColumns: "false",
+      field: "message"
+      separator: "\t"
+      columns: ["Shipment", "OrderDT", "PrintDT", "ShipDT", "Commitment", "DelvDate"]
+      skipEmptyColumns: "false"
       autoGenerateColumnNames: false
     }
   }
