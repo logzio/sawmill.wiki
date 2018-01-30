@@ -3,22 +3,22 @@
 * paths - a list of strings representing paths. (optional - either use path or paths depending on if you want to convert multiple values or one)
 * type - one of [int,long,float,double,string,boolean]
 
-### Examples:
-```hokon
+### Examples
+```hocon
 {  
   convert: {  
     config: {  
-      path: "ENV_VAR",
+      path: "ENV_VAR"
       type: "string"
     }
   }
 }
 ```
-```hokon
+```hocon
 {  
   convert: {  
     config: {  
-      paths: ["json.account_uri", "json.exit_code", "json.group","json.level","json.message_id"],
+      paths: ["json.account_uri", "json.exit_code", "json.group","json.level","json.message_id"]
       type: "string"
     }
   }
