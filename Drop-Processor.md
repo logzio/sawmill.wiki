@@ -1,12 +1,12 @@
 # Drop [drop]
 * percentage, default to 100 which is full drop, can be used to throttle
 
-### Example:
-```hokon
+### Example
+```hocon
 {  
-  drop:{  
-    config:{  
-      percentage:"100"
+  drop: {  
+    config: {  
+      percentage: "100"
     }
   }
 }
