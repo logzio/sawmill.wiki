@@ -27,7 +27,7 @@
         * [Math Processor](https://github.com/logzio/sawmill/wiki/Drop-Processor)
         * [AhoCorasick Processor](https://github.com/logzio/sawmill/wiki/AhoCorasick-Processor)
         * [XML Processor](https://github.com/logzio/sawmill/wiki/XML-Processor)
-    * Operators
+    * [Operators](https://github.com/logzio/sawmill/wiki/If-Statement-Operators)
         * And 
         * Or
         * Not
