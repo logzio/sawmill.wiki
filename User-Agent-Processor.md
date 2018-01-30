@@ -9,6 +9,7 @@
   userAgent: {  
     config: {  
       field: "User_Agent"
+      prefix: "UA-"
     }
   }
 }
