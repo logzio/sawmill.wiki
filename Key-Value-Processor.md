@@ -10,15 +10,15 @@
 * allowDuplicateValues (optional = default false)
 * prefix (optional)
 
-### Example:
-```hokon
+### Example
+```hocon
 {  
-  kv:{  
-    config:{  
-      field:"cont_labels",
-      targetField:"params",
-      fieldSplit:" ",
-      valueSplit:":",
+  kv: {  
+    config: {  
+      field: "cont_labels"
+      targetField: "params"
+      fieldSplit: " "
+      valueSplit: ":"
       trim: "\""
     }
   }
