@@ -15,8 +15,8 @@ has following structure:
   }
 }
 ```
-There are 3 sawmill operations for **"if"** statement:
-* and [array]
+There are 3 operations for **"if"** statement:
+* ### and [array]
 ```hocon
 {
   if: {
@@ -26,7 +26,7 @@ There are 3 sawmill operations for **"if"** statement:
   }
 }
 ``` 
-* or [array]
+* ### or [array]
 ```hocon
 {
   if: {
@@ -36,7 +36,7 @@ There are 3 sawmill operations for **"if"** statement:
   }
 }
 ```
-* not [array] 
+* ### not [array] 
 ```hocon
 {
   if: {
