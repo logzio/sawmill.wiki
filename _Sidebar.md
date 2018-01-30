@@ -6,7 +6,7 @@
         * [GeoIP Processor](https://github.com/logzio/sawmill/wiki/GeoIp-Processor)
         * [Add Field Processor](https://github.com/logzio/sawmill/wiki/Add-Field-Processor)
         * [Append List Processor](https://github.com/logzio/sawmill/wiki/Append-List-Processor)
-        * Add Tag Processor
+        * [Add Tag Processor](https://github.com/logzio/sawmill/wiki/Add-Tag-Processor)
         * Date Processor
         * Drop Processor
         * JSON Processor
