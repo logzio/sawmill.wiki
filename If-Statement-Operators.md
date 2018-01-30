@@ -6,11 +6,8 @@ has following structure:
     condition: {  
       ...
       },
-      then: [  
-        {  
-          ...
-        }
-      ]
+      then: [{...}, {...}]
+      else: [{...}, {...}]         
     }
   }
 }
