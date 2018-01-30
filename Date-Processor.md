@@ -4,7 +4,7 @@
 * formats - An array, one of these: https://docs.oracle.com/javase/8/docs/api/java/time/format/DateTimeFormatter.html
 * timeZone - one of these: https://docs.oracle.com/javase/8/docs/api/java/time/ZoneId.html (optional) You can try to use this timezone list http://joda-time.sourceforge.net/timezones.html but make sure to test because not all zones exist in sawmill.
 
-### Example:
+### Examples:
 ```hokon
 {
   date: {
@@ -18,3 +18,18 @@
   }
 }
 ```
+```hokon
+{  
+  date: {  
+    config: {  
+      field: "timestamp",
+      targetField: "@timestamp",
+      timeZone: "Europe/Paris",
+      formats: [  
+        "MMMM dd.... yyyy hh:mm:ss a 'CEST'\"",
+        "\"MMMM  d.... yyyy hh:mm:ss a 'CEST'\"",
+        "\"MMMM d.... yyyy hh:mm:ss a 'CEST'"
+      ]
+    }
+  }
+}
