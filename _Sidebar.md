@@ -12,7 +12,7 @@
         * [JSON Processor](https://github.com/logzio/sawmill/wiki/JSON-Processor)
         * [Key Value Processor](https://github.com/logzio/sawmill/wiki/Key-Value-Processor)
         * [Remove Field Processor](https://github.com/logzio/sawmill/wiki/Remove-Field-Processor)
-        * Remove Tag Processor
+        * [Remove Tag Processor](https://github.com/logzio/sawmill/wiki/Remove-Tag-Processor)
         * Rename Field Processor
         * Substitue Processor
         * User Agent Processor
