@@ -10,7 +10,7 @@
         * [Date Processor](https://github.com/logzio/sawmill/wiki/Date-Processor)
         * [Drop Processor](https://github.com/logzio/sawmill/wiki/Drop-Processor)
         * [JSON Processor](https://github.com/logzio/sawmill/wiki/JSON-Processor)
-        * Key Value Processor
+        * [Key Value Processor](https://github.com/logzio/sawmill/wiki/Key-Value-Processor)
         * Remove Field Processor
         * Remove Tag Processor
         * Rename Field Processor
