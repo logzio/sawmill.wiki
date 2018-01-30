@@ -3,25 +3,25 @@
 * pattern
 * replacement
 
-### Examples:
-```hokon
+### Examples
+```hocon
 {  
-  gsub:{  
-    config:{  
-      field:"kv",
-      pattern:"dst-xlated ip",
-      replacement:"dst-xlated_ip"
+  gsub: {  
+    config: {  
+      field: "kv"
+      pattern: "dst-xlated ip"
+      replacement: "dst-xlated_ip"
     }
   }
 }
 ```
-```hokon
+```hocon
 {  
-  gsub:{  
-    config:{  
-      field:"parsed_json_key",
-      pattern:"[\\s/\\\\?#-\\.]",
-      replacement:"_"
+  gsub: {  
+    config: {  
+      field: "parsed_json_key"
+      pattern: "[\\s/\\\\?#-\\.]"
+      replacement: "_"
     }
   }
 }
