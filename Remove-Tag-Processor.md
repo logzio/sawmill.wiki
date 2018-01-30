@@ -1,13 +1,13 @@
 # Remove Tag [removeTag]
  Supports "templates"
-* tags - list of tags - [array
+* tags - list of tags - [array]
 
 ### Example
-```hokon
+```hocon
 {  
-  removeTag:{  
-    config:{  
-      tags:["_grokparsefailure"]
+  removeTag: {  
+    config: {  
+      tags: ["_grokparsefailure"]
     }
   }
 }
