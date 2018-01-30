@@ -16,7 +16,7 @@
         * [Rename Field Processor](https://github.com/logzio/sawmill/wiki/Rename-Field-Processor)
         * [Substitue Processor](https://github.com/logzio/sawmill/wiki/Substitue-Processor)
         * [User Agent Processor](https://github.com/logzio/sawmill/wiki/User-Agent-Processor)
-        * Split Processor
+        * [Split Processor](https://github.com/logzio/sawmill/wiki/Split-Processor)
         * LowerCase Processor
         * UpperCase Processor
         * Strip Processor
