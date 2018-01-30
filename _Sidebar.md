@@ -14,7 +14,7 @@
         * [Remove Field Processor](https://github.com/logzio/sawmill/wiki/Remove-Field-Processor)
         * [Remove Tag Processor](https://github.com/logzio/sawmill/wiki/Remove-Tag-Processor)
         * [Rename Field Processor](https://github.com/logzio/sawmill/wiki/Rename-Field-Processor)
-        * Substitue Processor
+        * [Substitue Processor](https://github.com/logzio/sawmill/wiki/Substitue-Processor)
         * User Agent Processor
         * Split Processor
         * LowerCase Processor
