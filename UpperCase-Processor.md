@@ -2,7 +2,7 @@
 * fields [array]
 
 ### Example:
-```hokon
+```hocon
 {  
   upperCase: {  
     config: {  
