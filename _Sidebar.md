@@ -4,7 +4,7 @@
     * [Processors](https://github.com/logzio/sawmill/wiki/Processors)
         * [Grok Processor](https://github.com/logzio/sawmill/wiki/Grok-Processor)
         * [GeoIP Processor](https://github.com/logzio/sawmill/wiki/GeoIp-Processor)
-        * Add Field Processor
+        * [Add Field Processor](https://github.com/logzio/sawmill/wiki/Add-Field-Processor)
         * Append List Processor
         * Add Tag Processor
         * Date Processor
