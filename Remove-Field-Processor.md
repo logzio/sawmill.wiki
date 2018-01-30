@@ -12,14 +12,12 @@ Supports "templates"
     }
   }
 }
-
+```
+```hokon
 {  
   removeField:{  
     config:{  
-      fields:[  
-        "full_timestamp",
-        "timestamp"
-      ]
+      fields:[ "full_timestamp", "timestamp"]
     }
   }
 }
