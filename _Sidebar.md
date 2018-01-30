@@ -26,7 +26,7 @@
         * [Translate Processor](https://github.com/logzio/sawmill/wiki/Translate-Processor)
         * [Math Processor](https://github.com/logzio/sawmill/wiki/Drop-Processor)
         * [AhoCorasick Processor](https://github.com/logzio/sawmill/wiki/AhoCorasick-Processor)
-        * XML Processor
+        * [XML Processor](https://github.com/logzio/sawmill/wiki/XML-Processor)
     * Conditions
         * And 
         * Or
