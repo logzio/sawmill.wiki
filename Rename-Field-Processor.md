@@ -3,12 +3,12 @@
 * to - the new name of that field
 
 ### Example
-```hokon
+```hocon
 {  
-  rename:{  
-    config:{  
-      from:"log",
-      to:"message"
+  rename: {  
+    config: {  
+      from: "log"
+      to: "message"
     }
   }
 }
