@@ -27,7 +27,15 @@
         * [Math Processor](https://github.com/logzio/sawmill/wiki/Drop-Processor)
         * [AhoCorasick Processor](https://github.com/logzio/sawmill/wiki/AhoCorasick-Processor)
         * [XML Processor](https://github.com/logzio/sawmill/wiki/XML-Processor)
-    * Conditions
+    * Operators
         * And 
         * Or
+        * Not
+    * Conditions
+        * In
+        * hasValue
+        * matchRegex
+        * exists
+        * fieldType
+        * mathComparator
     * Pipeline and PipelineExecutor
