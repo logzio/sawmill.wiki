@@ -2,11 +2,11 @@
 * fields [array]
 
 ### Example
-```hokon
+```hocon
 {  
-  "strip":{  
-    "config":{  
-      "fields":["message"]
+  strip: {  
+    config: {  
+      fields: ["message"]
     }
   }
 }
