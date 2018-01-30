@@ -11,7 +11,7 @@
         * [Drop Processor](https://github.com/logzio/sawmill/wiki/Drop-Processor)
         * [JSON Processor](https://github.com/logzio/sawmill/wiki/JSON-Processor)
         * [Key Value Processor](https://github.com/logzio/sawmill/wiki/Key-Value-Processor)
-        * Remove Field Processor
+        * [Remove Field Processor](https://github.com/logzio/sawmill/wiki/Remove-Field-Processor)
         * Remove Tag Processor
         * Rename Field Processor
         * Substitue Processor
