@@ -23,7 +23,7 @@
         * [Convert Processor](https://github.com/logzio/sawmill/wiki/Convert-Processor)
         * [CSV Processor](https://github.com/logzio/sawmill/wiki/CSV-Processor)
         * [Anonymize Processor](https://github.com/logzio/sawmill/wiki/Anonymize-Processor)
-        * Translate Processor
+        * [Translate Processor](https://github.com/logzio/sawmill/wiki/Translate-Processor)
         * Math Processor
         * AhoCorasick Processor
         * XML Processor
