@@ -3,21 +3,21 @@ Supports "templates"
 * path - (dotted path, i.e: a.b.c)
 * fields - array of fields to remove, i.e. ["timestamp","message"]
 
-### Examples:
-```hokon
+### Examples
+```hocon
 {  
-  removeField:{  
-    config:{  
-      path:"Message"
+  removeField: {  
+    config: {  
+      path: "Message"
     }
   }
 }
 ```
-```hokon
+```hocon
 {  
-  removeField:{  
-    config:{  
-      fields:[ "full_timestamp", "timestamp"]
+  removeField: {  
+    config: {  
+      fields: [ "full_timestamp", "timestamp"]
     }
   }
 }
