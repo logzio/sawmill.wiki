@@ -16,7 +16,8 @@
       field: "message",
       separator: "\t",
       columns: ["Shipment", "OrderDT", "PrintDT", "ShipDT", "Commitment", "DelvDate"],
-      skipEmptyColumns: "false"
+      skipEmptyColumns: "false",
+      autoGenerateColumnNames: false
     }
   }
 }
