@@ -22,7 +22,7 @@
         * [Strip Processor](https://github.com/logzio/sawmill/wiki/Strip-Processor)
         * [Convert Processor](https://github.com/logzio/sawmill/wiki/Convert-Processor)
         * [CSV Processor](https://github.com/logzio/sawmill/wiki/CSV-Processor)
-        * Anonymize Processor
+        * [Anonymize Processor](https://github.com/logzio/sawmill/wiki/Anonymize-Processor)
         * Translate Processor
         * Math Processor
         * AhoCorasick Processor
