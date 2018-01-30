@@ -3,11 +3,11 @@
 * separator
 
 ### Example
-```hokon
+```hocon
 {  
   split: {  
     config: {  
-      field: "xFor",
+      field: "xFor"
       separator: ","
     }
   }
