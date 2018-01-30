@@ -8,7 +8,7 @@
         * [Append List Processor](https://github.com/logzio/sawmill/wiki/Append-List-Processor)
         * [Add Tag Processor](https://github.com/logzio/sawmill/wiki/Add-Tag-Processor)
         * [Date Processor](https://github.com/logzio/sawmill/wiki/Date-Processor)
-        * Drop Processor
+        * [Drop Processor](https://github.com/logzio/sawmill/wiki/Drop-Processor)
         * JSON Processor
         * Key Value Processor
         * Remove Field Processor
