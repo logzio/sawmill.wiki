@@ -18,7 +18,7 @@
         * [User Agent Processor](https://github.com/logzio/sawmill/wiki/User-Agent-Processor)
         * [Split Processor](https://github.com/logzio/sawmill/wiki/Split-Processor)
         * [LowerCase Processor](https://github.com/logzio/sawmill/wiki/LowerCase-Processor)
-        * UpperCase Processor
+        * [UpperCase Processor](https://github.com/logzio/sawmill/wiki/UpperCase-Processor)
         * Strip Processor
         * Convert Processor
         * CSV Processor
