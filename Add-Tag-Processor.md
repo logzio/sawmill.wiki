@@ -5,11 +5,9 @@ Supports "templates"
 ### example:
 ```hokon
 {  
-  addTag:{  
-    config:{  
-      tags:[  
-        "mongodb"
-      ]
+  addTag: {  
+    config: {  
+      tags: ["mongodb"]
     }
   }
 }
