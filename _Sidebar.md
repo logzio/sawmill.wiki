@@ -3,7 +3,31 @@
 * [Language, Definitions and Entities]
     * [Processors](https://github.com/logzio/sawmill/wiki/Processors)
         * [Grok Processor](https://github.com/logzio/sawmill/wiki/Grok-Processor)
-        * GeoIP Processor
+        * [GeoIP Processor](https://github.com/logzio/sawmill/wiki/GeoIp-Processor)
+        * Add Field Processor
+        * Append List Processor
+        * Add Tag Processor
+        * Date Processor
+        * Drop Processor
+        * JSON Processor
+        * Key Value Processor
+        * Remove Field Processor
+        * Remove Tag Processor
+        * Rename Field Processor
+        * Substitue Processor
+        * User Agent Processor
+        * Split Processor
+        * LowerCase Processor
+        * UpperCase Processor
+        * Strip Processor
+        * Convert Processor
+        * CSV Processor
+        * Append List Processor
+        * Anonymize Processor
+        * Translate Processor
+        * Math Processor
+        * AhoCorasick Processor
+        * XML Processor
     * Conditions
         * And 
         * Or
