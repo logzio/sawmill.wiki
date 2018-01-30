@@ -3,16 +3,14 @@
 * targetField
 * tagsOnSuccess [array] (optional)
 
-### Example:
-```hokon
+### Example
+```hocon
 {
   geoIp: {
     config: {
-      sourceField: "ip",
-      targetField: "geoip",
-      tagsOnSuccess: [
-        "geo-ip"
-      ]
+      sourceField: "ip"
+      targetField: "geoip"
+      tagsOnSuccess: ["geo-ip"]
     }
   }
 }
