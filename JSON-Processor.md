@@ -2,13 +2,13 @@
 * field
 * targetField (optional)
 
-### Example:
-```hokon
+### Example
+```hocon
 {  
-  json:{  
-    config:{  
-      field:"json",
-      targetField:"params"
+  json: {  
+    config: {  
+      field: "json"
+      targetField: "params"
     }
   }
 }
