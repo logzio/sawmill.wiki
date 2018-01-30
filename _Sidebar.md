@@ -19,7 +19,7 @@
         * [Split Processor](https://github.com/logzio/sawmill/wiki/Split-Processor)
         * [LowerCase Processor](https://github.com/logzio/sawmill/wiki/LowerCase-Processor)
         * [UpperCase Processor](https://github.com/logzio/sawmill/wiki/UpperCase-Processor)
-        * Strip Processor
+        * [Strip Processor](https://github.com/logzio/sawmill/wiki/Strip-Processor)
         * Convert Processor
         * CSV Processor
         * Append List Processor
