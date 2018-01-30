@@ -1,4 +1,4 @@
-## Grok [grok]
+# Grok [grok]
 * field
 * patterns [array]
 * overwrite [array] (optional)
@@ -15,7 +15,7 @@
   }
 }
 ```
-```hokon
+```hocon
 {  
   grok: {  
     config: {  
