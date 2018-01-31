@@ -1,0 +1,24 @@
+# Sawmill Pipeline
+### Language
+Sawmill pipeline should be written with JSON or HOCON format.
+All wiki examples are in HOCON format.
+
+### Definitions
+Sawmill pipeline is a list of the steps that should process on JSON document.
+The steps executes in regular order.
+The pipeline step is a [processor](https://github.com/logzio/sawmill/wiki/Processors) or [if statement](https://github.com/logzio/sawmill/wiki/If-Statement-Operators).
+
+```hocon
+{
+  steps: [
+    {<processor or statement>}
+    ...
+    {<processor or statement>}
+  ]
+}
+```
+### Entities  
+* Templates is the ability to add data from other fields to a new field name or value.
+You can call the value of another field using "mustache" syntax EG: {{field_name}}
+Date template could be used to put the current date in a desired format
+The below example is how to add a field called "timestamp" with the previous values of the "date" and "time" fields, and the current year
