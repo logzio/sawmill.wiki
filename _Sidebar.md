@@ -32,7 +32,7 @@
             * [And](https://github.com/logzio/sawmill/wiki/And-Operator)
             * [Or](https://github.com/logzio/sawmill/wiki/Or-Operator)
             * [Not](https://github.com/logzio/sawmill/wiki/Not-Operator)
-        * Conditions
+        * [Conditions](https://github.com/logzio/sawmill/wiki/Conditions)
             * [in](https://github.com/logzio/sawmill/wiki/In-Condition)
             * [hasValue](https://github.com/logzio/sawmill/wiki/hasValue-Condition)
             * [matchRegex](https://github.com/logzio/sawmill/wiki/matchRegex-Condition)
