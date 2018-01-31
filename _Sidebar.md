@@ -32,8 +32,8 @@
         * Or
         * Not
     * Conditions
-        * [In](https://github.com/logzio/sawmill/wiki/In-Condition)
-        * hasValue
+        * [in](https://github.com/logzio/sawmill/wiki/In-Condition)
+        * [hasValue](https://github.com/logzio/sawmill/wiki/hasValue-Condition)
         * matchRegex
         * exists
         * fieldType
