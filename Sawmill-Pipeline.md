@@ -1,9 +1,9 @@
 # Sawmill Pipeline
-### Language
+### Pipeline Language
 Sawmill pipeline should be written with JSON or HOCON format.
 All wiki examples are in HOCON format.
 
-### Definitions
+### Pipeline Structure
 Sawmill pipeline is a list of the steps that should process on JSON document.
 The steps executes in regular order.
 The pipeline step is a [processor](https://github.com/logzio/sawmill/wiki/Processors) or [if statement](https://github.com/logzio/sawmill/wiki/If-Statement-Operators).
