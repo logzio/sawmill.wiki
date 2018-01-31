@@ -32,7 +32,7 @@
         * Or
         * Not
     * Conditions
-        * In
+        * [In](https://github.com/logzio/sawmill/wiki/In-Condition)
         * hasValue
         * matchRegex
         * exists
