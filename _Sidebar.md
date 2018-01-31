@@ -29,7 +29,7 @@
         * [XML Processor](https://github.com/logzio/sawmill/wiki/XML-Processor)
     * [If statement](https://github.com/logzio/sawmill/wiki/If-Statement-Operators)
         * Operators
-            * And
+            * [And](https://github.com/logzio/sawmill/wiki/And-Operator)
             * Or
             * Not
         * Conditions
