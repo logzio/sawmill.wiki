@@ -40,5 +40,5 @@
             * [fieldType](https://github.com/logzio/sawmill/wiki/fieldType-Condition)
             * [mathComparator](https://github.com/logzio/sawmill/wiki/mathComparator-Condition)
             * [Examples](https://github.com/logzio/sawmill/wiki/Conditions-Examples)
-    * [Additional Commands]
+    * [Additional Commands](https://github.com/logzio/sawmill/wiki/Additional-Commands)
     * PipelineExecutor
