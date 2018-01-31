@@ -1,4 +1,4 @@
-Processor is a autonomic block of the sawmill pipeline. Processor executes transformation on JSON document.
+# Processors
  * [Grok Processor](https://github.com/logzio/sawmill/wiki/Grok-Processor)
  * [GeoIP Processor](https://github.com/logzio/sawmill/wiki/GeoIp-Processor)
  * [Add Field Processor](https://github.com/logzio/sawmill/wiki/Add-Field-Processor)
