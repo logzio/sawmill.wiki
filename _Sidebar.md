@@ -28,12 +28,16 @@
         * [AhoCorasick Processor](https://github.com/logzio/sawmill/wiki/AhoCorasick-Processor)
         * [XML Processor](https://github.com/logzio/sawmill/wiki/XML-Processor)
     * [If statement](https://github.com/logzio/sawmill/wiki/If-Statement-Operators)
-    * Conditions
-        * [in](https://github.com/logzio/sawmill/wiki/In-Condition)
-        * [hasValue](https://github.com/logzio/sawmill/wiki/hasValue-Condition)
-        * [matchRegex](https://github.com/logzio/sawmill/wiki/matchRegex-Condition)
-        * [exists](https://github.com/logzio/sawmill/wiki/exists-Condition)
-        * [fieldType](https://github.com/logzio/sawmill/wiki/fieldType-Condition)
-        * [mathComparator](https://github.com/logzio/sawmill/wiki/mathComparator-Condition)
-        * [Examples](https://github.com/logzio/sawmill/wiki/Conditions-Examples)
+        * Operators
+            * And
+            * Or
+            * Not
+        * Conditions
+            * [in](https://github.com/logzio/sawmill/wiki/In-Condition)
+            * [hasValue](https://github.com/logzio/sawmill/wiki/hasValue-Condition)
+            * [matchRegex](https://github.com/logzio/sawmill/wiki/matchRegex-Condition)
+            * [exists](https://github.com/logzio/sawmill/wiki/exists-Condition)
+            * [fieldType](https://github.com/logzio/sawmill/wiki/fieldType-Condition)
+            * [mathComparator](https://github.com/logzio/sawmill/wiki/mathComparator-Condition)
+            * [Examples](https://github.com/logzio/sawmill/wiki/Conditions-Examples)
     * Pipeline and PipelineExecutor
