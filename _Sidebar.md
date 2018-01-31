@@ -35,7 +35,7 @@
         * [in](https://github.com/logzio/sawmill/wiki/In-Condition)
         * [hasValue](https://github.com/logzio/sawmill/wiki/hasValue-Condition)
         * [matchRegex](https://github.com/logzio/sawmill/wiki/matchRegex-Condition)
-        * exists
+        * [exists](https://github.com/logzio/sawmill/wiki/exists-Condition)
         * fieldType
         * mathComparator
     * Pipeline and PipelineExecutor
