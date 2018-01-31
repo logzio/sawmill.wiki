@@ -28,7 +28,7 @@
         * [AhoCorasick Processor](https://github.com/logzio/sawmill/wiki/AhoCorasick-Processor)
         * [XML Processor](https://github.com/logzio/sawmill/wiki/XML-Processor)
     * [If statement](https://github.com/logzio/sawmill/wiki/If-Statement-Operators)
-        * Operators
+        * [Operators](https://github.com/logzio/sawmill/wiki/Operators)
             * [And](https://github.com/logzio/sawmill/wiki/And-Operator)
             * [Or](https://github.com/logzio/sawmill/wiki/Or-Operator)
             * [Not](https://github.com/logzio/sawmill/wiki/Not-Operator)
