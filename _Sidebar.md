@@ -30,8 +30,8 @@
     * [If statement](https://github.com/logzio/sawmill/wiki/If-Statement-Operators)
         * Operators
             * [And](https://github.com/logzio/sawmill/wiki/And-Operator)
-            * Or
-            * Not
+            * [Or](https://github.com/logzio/sawmill/wiki/Or-Operator)
+            * [Not]
         * Conditions
             * [in](https://github.com/logzio/sawmill/wiki/In-Condition)
             * [hasValue](https://github.com/logzio/sawmill/wiki/hasValue-Condition)
