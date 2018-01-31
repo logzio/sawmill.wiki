@@ -1,6 +1,6 @@
 * [Home](https://github.com/logzio/sawmill/wiki)
 * [Getting started](https://github.com/logzio/sawmill/wiki/Getting-started)
-* [Language, Definitions and Entities]
+* [Sawmill Pipeline](https://github.com/logzio/sawmill/wiki/Sawmill-Pipeline)
     * [Processors](https://github.com/logzio/sawmill/wiki/Processors)
         * [Grok Processor](https://github.com/logzio/sawmill/wiki/Grok-Processor)
         * [GeoIP Processor](https://github.com/logzio/sawmill/wiki/GeoIp-Processor)
@@ -40,4 +40,4 @@
             * [fieldType](https://github.com/logzio/sawmill/wiki/fieldType-Condition)
             * [mathComparator](https://github.com/logzio/sawmill/wiki/mathComparator-Condition)
             * [Examples](https://github.com/logzio/sawmill/wiki/Conditions-Examples)
-    * Pipeline and PipelineExecutor
+    *PipelineExecutor
