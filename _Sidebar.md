@@ -34,7 +34,7 @@
     * Conditions
         * [in](https://github.com/logzio/sawmill/wiki/In-Condition)
         * [hasValue](https://github.com/logzio/sawmill/wiki/hasValue-Condition)
-        * matchRegex
+        * [matchRegex](https://github.com/logzio/sawmill/wiki/matchRegex-Condition)
         * exists
         * fieldType
         * mathComparator
