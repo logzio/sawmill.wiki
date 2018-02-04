@@ -1,4 +1,5 @@
 # Json [json]
+This processor parses a JSON string into a JSON object.
 * field
 * targetField (optional)
 
