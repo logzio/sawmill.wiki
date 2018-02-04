@@ -1,4 +1,5 @@
 # Translate [translate]
+This processor allows you to check the value of a field and then add an additional field or overwrite the original field with a new value.  It's a good processor for translating status codes to actual human-readable values. 
 * field
 * targetField
 * fallback (optional)
