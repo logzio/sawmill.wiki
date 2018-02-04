@@ -1,4 +1,4 @@
-![Sawmill Logo](logo.png)
+![Sawmill Logo](https://github.com/logzio/sawmill/blob/master/logo.png)
 
 Welcome to the sawmill wiki!
 
