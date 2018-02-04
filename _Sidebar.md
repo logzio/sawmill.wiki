@@ -41,4 +41,3 @@
             * [mathComparator](https://github.com/logzio/sawmill/wiki/mathComparator-Condition)
         * [Examples](https://github.com/logzio/sawmill/wiki/Conditions-Examples)
     * [Additional Commands](https://github.com/logzio/sawmill/wiki/Additional-Commands)
-    * PipelineExecutor
