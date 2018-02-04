@@ -1,4 +1,5 @@
 # CSV [csv]
+This processor allows you to extract fields from a string that is in a CSV format.  The CSV can have any separator and works only if the columns are in the same order.  This processor also allows you to convert the fields after they are extracted to different formats. 
 * field
 * targetField (optional)
 * separator (optional)
