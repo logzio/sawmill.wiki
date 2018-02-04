@@ -1,7 +1,7 @@
 # Sawmill Pipeline
 ### Pipeline Language
 Sawmill pipeline should be written with JSON or HOCON format.
-All wiki examples are in HOCON format. [More info on HOCON here](https://github.com/lightbend/config/blob/master/HOCON.md){:target="_blank"}
+All wiki examples are in HOCON format. [More info on HOCON here](https://github.com/lightbend/config/blob/master/HOCON.md)
 
 ### Pipeline Structure
 Sawmill pipeline is a list of the steps that should process on document.
