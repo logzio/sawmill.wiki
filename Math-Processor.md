@@ -1,4 +1,5 @@
 # Math [math]
+This processor allows you to run mathematical functions on one or more fields, and output the value to a new field. 
 * targetField
 * expression
 
