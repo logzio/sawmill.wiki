@@ -24,7 +24,7 @@
         * [CSV Processor](https://github.com/logzio/sawmill/wiki/CSV-Processor)
         * [Anonymize Processor](https://github.com/logzio/sawmill/wiki/Anonymize-Processor)
         * [Translate Processor](https://github.com/logzio/sawmill/wiki/Translate-Processor)
-        * [Math Processor](https://github.com/logzio/sawmill/wiki/Drop-Processor)
+        * [Math Processor](https://github.com/logzio/sawmill/wiki/Math-Processor)
         * [AhoCorasick Processor](https://github.com/logzio/sawmill/wiki/AhoCorasick-Processor)
         * [XML Processor](https://github.com/logzio/sawmill/wiki/XML-Processor)
     * [If statement](https://github.com/logzio/sawmill/wiki/If-Statement-Operators)
