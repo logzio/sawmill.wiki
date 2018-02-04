@@ -1,3 +1,5 @@
+![Sawmill Logo](logo.png)
+
 Welcome to the sawmill wiki!
 
 Sawmill is an open source Java Library which enable data processing, enrichments, filtering and transformations.
