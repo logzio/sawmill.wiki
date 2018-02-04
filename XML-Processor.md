@@ -1,4 +1,5 @@
 # XML [xml]
+This processor allows you to parse XML documents into fields. 
 * field
 * targetField
 * storeXml [boolean, default = true]
