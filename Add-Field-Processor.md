@@ -1,5 +1,5 @@
 # Add Field [addField]
-Can also be used to "replace" a field value - supports "templates"
+Using this processor you can add a field to the document, this field can be made up of data from other fields using the[Template](https://github.com/logzio/sawmill/wiki/Sawmill-Pipeline#templates) feature.  It can also be used to "replace" a field value.
 * path (the path to the field to add, doted fqdn) (required)
 * value (required)
 
