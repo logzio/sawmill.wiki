@@ -1,7 +1,9 @@
 ![Sawmill Logo](https://github.com/logzio/sawmill/blob/master/logo.png)
 
-Welcome to the sawmill wiki!
+Welcome to the Sawmill wiki!
 
-Sawmill is an open source Java Library which enable data processing, enrichments, filtering and transformations.
+Sawmill is a JSON transformation open source library.
 
-Using Sawmill pipelines you can process documents with groks, geoip, user-agent resolving, add or remove fields/tags and more dynamically inside your JVM based application.
+It enables you to enrich, transform, and filter your JSON documents.
+
+Using Sawmill pipelines you can integrate your favorite groks, geoip, user-agent resolving, add or remove fields/tags and more in a descriptive manner, using configuration files or builders, in a simple DSL, allowing you to dynamically change transformations.
