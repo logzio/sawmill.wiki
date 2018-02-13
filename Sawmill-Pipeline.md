@@ -33,3 +33,38 @@ The example is how to add a field called "timestamp" with the previous values of
   }
 }
 ```
+
+### If Statement
+You can add conditions in pipelines. `If` conditions have the following structure:
+
+```hocon
+{  
+  if: {  
+    condition: {  
+      <condition or operator>
+      },
+      then: [{<processor or statement>}, {<processor or statement>}]
+      else: [{<processor or statement>}, {<processor or statement>}]         
+    }
+  }
+}
+```
+
+Here is an example of a pipeline which will drop any Doc if its 'message' field is starting with '#'
+ 
+```
+{
+  if: {
+    condition: {
+      matchRegex: {
+        field: "message"
+        regex: "^#"
+        matchPartOfValue: "true"
+      }
+    },
+    "then": [{
+      "drop": { "config": {} }
+    }]
+  }
+}
+```
