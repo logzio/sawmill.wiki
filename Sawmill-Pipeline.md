@@ -20,6 +20,7 @@ The pipeline step is a [processor](https://github.com/logzio/sawmill/wiki/Proces
 ### Templates  
 Templates is the ability to add data from other fields to a new field name or value. Sawmill uses [mustache](https://github.com/spullara/mustache.java) for templating.
 * You can call the value of another field using [Mustache syntax](http://mustache.github.io/mustache.5.html) EG: {{field_name}}
+* You can call the value of an element in an array field by using {{field_name.index}}. EG:  {{field_name.0}} or {{field_name.first}}, {{field_name.last}}
 * Date template could be used to put the current date in a desired format
 
 The example is how to add a field called "timestamp" with the previous values of the "date" and "time" fields, and the current year
