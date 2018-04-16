@@ -1,5 +1,5 @@
 # Grok [grok]
-This processor allows you to extract fields from a string field using GROK expressions which are made up of GROK patterns. You can find the build in grok patterns [here](http://elasticsearch-2.staging.us-east-1.internal.logz.io:9200/_cat/indices/kibana-logz-*?v&h=index&format=json).  You can learn about grok and test your expressions on [Grok Debugger](https://grokdebug.herokuapp.com/).
+This processor allows you to extract fields from a string field using GROK expressions which are made up of GROK patterns. You can find the build in grok patterns [here](https://github.com/logzio/sawmill/tree/master/sawmill-core/src/main/resources/grok/patterns).  You can learn about grok and test your expressions on [Grok Debugger](https://grokdebug.herokuapp.com/).
 * field
 * patterns [array]
 * overwrite [array] (optional)
