@@ -16,3 +16,5 @@ This processor enriches the document with geoIp data based on the [Max Mind](htt
   }
 }
 ```
+
+To use the GeoIP processor, users are required to download the MaxMind database from https://dev.maxmind.com/geoip/geoip2/geolite2/ and configure the GeoIP processor with the location of the downloaded file. 
