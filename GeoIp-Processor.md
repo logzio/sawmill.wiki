@@ -12,6 +12,8 @@ GeoIpConfiguration geoIpConfiguration = new GeoIpConfiguration(mmdbFilePath);
 Pipeline.Factory factory = new Pipeline.Factory(geoIpConfiguration);
 ```
 
+### GeoIpProcessor
+
 This processor enriches the document with geoIp data based on the [Max Mind](https://www.maxmind.com/en/geoip-demo) geoIp database. 
 * sourceField
 * targetField
