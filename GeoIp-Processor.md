@@ -23,5 +23,6 @@ That is done by providing a ```new GeoIpConfiguration("<path_to_mmdb>")``` to th
 ### Example
 ```java
 String mmdbFilePath = "Geo2Lite-city.mmdb";
-GeoIpConfiguration geoIpConfiguration = new GeoIpConfiguration(mmdbFilePath);Pipeline.Factory factory = new Pipeline.Factory(geoIpConfiguration);
+GeoIpConfiguration geoIpConfiguration = new GeoIpConfiguration(mmdbFilePath);
+Pipeline.Factory factory = new Pipeline.Factory(geoIpConfiguration);
 ```
