@@ -1,3 +1,5 @@
+# Geo IP [geoIp]
+
 ### GeoIpConfiguration
 
 To use the GeoIP processor, users are required to download the MaxMind database from https://dev.maxmind.com/geoip/geoip2/geolite2/ and configure the GeoIP processor with the location of the downloaded file. 
@@ -10,7 +12,6 @@ GeoIpConfiguration geoIpConfiguration = new GeoIpConfiguration(mmdbFilePath);
 Pipeline.Factory factory = new Pipeline.Factory(geoIpConfiguration);
 ```
 
-# Geo IP [geoIp]
 This processor enriches the document with geoIp data based on the [Max Mind](https://www.maxmind.com/en/geoip-demo) geoIp database. 
 * sourceField
 * targetField
