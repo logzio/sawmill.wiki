@@ -2,8 +2,10 @@
 
 ### GeoIpConfiguration
 
-To use the GeoIP processor, users are required to download the MaxMind database from https://dev.maxmind.com/geoip/geoip2/geolite2/ and configure the GeoIP processor with the location of the downloaded file. 
-That is done by providing a ```new GeoIpConfiguration("<path_to_mmdb>")``` to the ```Pipeline.Factory``` constructor. Pipeline creation will fail if the file is missing or invalid. If no ```GeoIpConfiguration``` was provided an exception will be thrown only during an attempt to create a ```GeoIpProcessor```.
+To use the GeoIP processor, users are required to download the MaxMind database from https://dev.maxmind.com/geoip/geoip2/geolite2/ and configure the *GeoIpProcessor* with the location of the downloaded file. 
+That is done by providing a ```new GeoIpConfiguration("<path_to_mmdb>")``` to the ```Pipeline.Factory``` constructor. 
+Pipeline creation will fail if the file is missing or invalid. 
+If no ```GeoIpConfiguration``` was provided an exception will be thrown only during an attempt to create a ```GeoIpProcessor```.
 
 ### Example
 ```java
