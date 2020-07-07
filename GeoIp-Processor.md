@@ -1,5 +1,8 @@
 # Geo IP [geoIp]
 
+### Downloading mmdb
+You can supply **maxMindGeoIpCityUrl** property during the Maven / Gradle build to fetch and automatically package Max Mind geo ip database within the jar and use **GeoLite2-City.tar.gz** name to pass to **GeoIpConfiguration**.
+
 ### GeoIpConfiguration
 
 To use the GeoIP processor, users are required to download the MaxMind database from https://dev.maxmind.com/geoip/geoip2/geolite2/ and configure the *GeoIpProcessor* with the location of the downloaded file. 
