@@ -22,7 +22,7 @@ Or:
 {
   rename: {
     config.renames: {
-      log: "message",
+      log: "message"
       OtherField: "NewOtherField"
     }
   }
