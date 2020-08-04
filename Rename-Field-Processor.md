@@ -19,14 +19,11 @@ Alternatively:
 Or:
 ```hocon
 {
-  steps: [
-    {
-      rename: {
-        config.renames: {
-            log: "message",
-            OtherField: "NewOtherField"
-         }
-      }
+  rename: {
+    config.renames: {
+      log: "message",
+      OtherField: "NewOtherField"
     }
-  ]
+  }
 }
+ 
