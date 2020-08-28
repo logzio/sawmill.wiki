@@ -17,7 +17,7 @@ This processor allows you to extract fields from a string that is in a CSV forma
       field: "message"
       separator: "\t"
       columns: ["Shipment", "OrderDT", "PrintDT", "ShipDT", "Commitment", "DelvDate"]
-      skipEmptyColumns: "false"
+      skipEmptyColumns: false
       autoGenerateColumnNames: false
     }
   }
