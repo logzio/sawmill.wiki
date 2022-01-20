@@ -14,48 +14,19 @@ This processor allows you to extract fields from a string which is in a key=valu
 
 ### Example
 ```hocon
-{  
-  kv: {  
-    config: {  
-      field: "cont_labels"
-      targetField: "params"
-      fieldSplit: " "
-      valueSplit: ":"
-      trim: "\""
-    }
-  }
-}
-
-```hocon
 {
-
-	"steps": [
-
-		{
-
-			"kv": {
-
-				"config": {
-
-					"field": "message",
-
-					"fieldSplit": " ",
-
-					"valueSplit": "=",
-
-					"includeKeys": [
-						"timestamp",
-						"msg",
-						"level"
-					]
-
-				}
-
-			}
-
-		}
-
-	]
-
+  "steps": [
+    {
+      "kv": {
+        "config": {
+          "field": "cont_labels",
+          "targetField": "params",
+          "fieldSplit": "",
+          "valueSplit": ":",
+          "trim": "//"
+        }
+      }
+    }
+  ]
 }
 ```
