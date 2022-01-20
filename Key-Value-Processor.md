@@ -21,7 +21,7 @@ This processor allows you to extract fields from a string which is in a key=valu
         "config": {
           "field": "cont_labels",
           "targetField": "params",
-          "fieldSplit": "",
+          "fieldSplit": " ",
           "valueSplit": ":",
           "trim": "//"
         }
