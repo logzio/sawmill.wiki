@@ -11,15 +11,24 @@ This processor allows you to extract fields from a string that is in a CSV forma
 
 ### Example
 ```hocon
-{  
-  csv: {  
-    config: {  
-      field: "message"
-      separator: "\t"
-      columns: ["Shipment", "OrderDT", "PrintDT", "ShipDT", "Commitment", "DelvDate"]
-      skipEmptyColumns: false
-      autoGenerateColumnNames: false
+{
+  "steps": [
+    {
+      "csv": {
+        "field": "message",
+        "separator": "/t",
+        "columns": [
+          "Shipment",
+          "OrderDT",
+          "PrintDT",
+          "ShipDT",
+          "Commitment",
+          "DelvDate"
+        ],
+        "skipEmptyColumns": "false",
+        "autoGenerateColumnNames": "false"
+      }
     }
-  }
+  ]
 }
 ```
