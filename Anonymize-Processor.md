@@ -9,12 +9,20 @@ This processor allows you to Anonymize fields by replacing values with a hash.
 
 ### Example
 ```HOCON
-{  
-  anonymize: {  
-    config: {  
-      fields: ["checksum"]
-      algorithm: "MD5"
-      key: "ThisIsMyHashingKey"
+{
+  "steps": [
+    {
+      "anonymize": {
+        "config": {
+          "fields": [
+            "checksum"
+          ],
+          "algorithm": "MD5",
+          "key": "ThisIsMyHashingKey"
+        }
+      }
     }
+  ]
+}
   }
 ```
