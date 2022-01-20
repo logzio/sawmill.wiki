@@ -5,12 +5,19 @@ This processor allows you to append additional data to a list (array) field, it 
 
 ### Example
 ```hocon
-{  
-  appendList: {  
-    config: {  
-      path: "geoip.coordinates"
-      values: ["{{geoip.longitude}}", "{{geoip.latitude}}"]
+{
+  "steps": [
+    {
+      "appendList": {
+        "config": {
+          "path": "geoip.coordinates",
+          "values": [
+            "{{geoip.longitude}}",
+            "{{geoip.latitude}}"
+          ]
+        }
+      }
     }
-  }
+  ]
 }
 ```
