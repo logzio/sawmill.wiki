@@ -24,5 +24,4 @@ This processor allows you to Anonymize fields by replacing values with a hash.
     }
   ]
 }
-  }
 ```
