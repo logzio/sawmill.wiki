@@ -7,21 +7,35 @@ Must provide exactly one of path or paths:
 
 ### Examples
 ```hocon
-{  
-  convert: {  
-    config: {  
-      path: "ENV_VAR"
-      type: "string"
+{
+  "steps": [
+    {
+      "convert": {
+        "config": {
+          "path": "ENV_VAR",
+          "type": "string"
+        }
+      }
     }
-  }
+  ]
 }
 ```
 ```hocon
-{  
-  convert: {  
-    config: {  
-      paths: ["json.account_uri", "json.exit_code", "json.group","json.level","json.message_id"]
-      type: "string"
+{
+  "steps": [
+    {
+      "convert": {
+        "config": {
+          "path": [
+            "json.account_uri",
+            "json.exit_code",
+            "json.group",
+            "json.level",
+            "json.message_id"
+          ],
+          "type": "string"
+        }
+      }
     }
-  }
+  ]
 }
