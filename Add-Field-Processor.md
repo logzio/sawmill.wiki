@@ -5,22 +5,30 @@ Using this processor you can add a field to the document, this field can be made
 
 ### Examples
 ```hocon
-{  
-  addField: {  
-    config: {  
-       path: "timestamp"
-       value: "{{Date}} {{time}}"
+{
+  "steps": [
+    {
+      "addField": {
+        "config": {
+          "path": "timestamp",
+          "value": "{{Date}} {{time}}"
+        }
+      }
     }
-  }
+  ]
 }
 ```
 ```hocon
-{  
-  addField: {  
-    config: {  
-      path: "start_time"
-      value: "{{start_time.0}}"
+{
+  "steps": [
+    {
+      "addField": {
+        "config": {
+          "path": "start_time",
+          "value": "{{start_time.0}}"
+        }
+      }
     }
-  }
+  ]
 }
 ```
