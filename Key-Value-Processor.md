@@ -25,4 +25,37 @@ This processor allows you to extract fields from a string which is in a key=valu
     }
   }
 }
+
+```hocon
+{
+
+	"steps": [
+
+		{
+
+			"kv": {
+
+				"config": {
+
+					"field": "message",
+
+					"fieldSplit": " ",
+
+					"valueSplit": "=",
+
+					"includeKeys": [
+						"timestamp",
+						"msg",
+						"level"
+					]
+
+				}
+
+			}
+
+		}
+
+	]
+
+}
 ```
