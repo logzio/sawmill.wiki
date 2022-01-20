@@ -4,11 +4,17 @@ This processor allows you to add tags to a document, it supports [templates](htt
 
 ### Example
 ```hocon
-{  
-  addTag: {  
-    config: {  
-      tags: ["mongodb"]
+{
+  "steps": [
+    {
+      "addTag": {
+        "config": {
+          "tags": [
+            "mongodb"
+          ]
+        }
+      }
     }
-  }
+  ]
 }
 ```
