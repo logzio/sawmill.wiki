@@ -9,12 +9,19 @@ the list of emits is saved on "targetField".
 
 # Example
 ```hocon
-{  
-  ahoCorasick: {  
-    config: {  
-      field: "message"
-      targetField: "_logzio_regex_sig"
-      inputWords: ["Exception", "exception"]
+{
+  "steps": [
+    {
+      "ahoCorasick": {
+        "config": {
+          "field": "message",
+          "targetField": "_logzio_regex_sig",
+          "inputWords": [
+            "Exception",
+            "exception"
+          ]
+        }
+      }
     }
-  }
+  ]
 }
