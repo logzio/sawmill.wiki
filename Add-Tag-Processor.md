@@ -10,7 +10,7 @@ This processor allows you to add tags to a document, it supports [templates](htt
       "addTag": {
         "config": {
           "tags": [
-            "mongodb"
+            "logzio_Tag"
           ]
         }
       }
