@@ -27,12 +27,18 @@ This processor enriches the document with geoIp data based on the [Max Mind](htt
 ### Example
 ```hocon
 {
-  geoIp: {
-    config: {
-      sourceField: "ip"
-      targetField: "geoip"
-      tagsOnSuccess: ["geo-ip"]
+  "steps": [
+    {
+      "geoIP": {
+        "config": {
+          "sourceField": "ip",
+          "targetField": "geoip",
+          "tagsOnSuccess": [
+            "geo-ip"
+          ]
+        }
+      }
     }
-  }
+  ]
 }
 ```
