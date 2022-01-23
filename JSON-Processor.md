@@ -5,12 +5,16 @@ This processor parses a JSON string into a JSON object.
 
 ### Example
 ```hocon
-{  
-  json: {  
-    config: {  
-      field: "json"
-      targetField: "params"
+{
+  "steps": [
+    {
+      "json": {
+        "config": {
+          "field": "message",
+          "targetField": "params"
+        }
+      }
     }
-  }
+  ]
 }
 ```
