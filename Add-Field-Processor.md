@@ -28,11 +28,25 @@ Using this processor you can add a field to the document, this field can be made
 {
   "steps": [
     {
-      "addField": {
-        "config": {
-          "path": "start_time",
-          "value": "{{start_time.0}}"
-        }
+      "if": {
+        "condition": {
+          "hasValue": {
+            "field": "value",
+            "possibleValues": [
+              "value"
+            ]
+          }
+        },
+        "then": [
+          {
+            "addField": {
+              "config": {
+                "path": "field",
+                "value": "value"
+              }
+            }
+          }
+        ]
       }
     }
   ]
