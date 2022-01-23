@@ -4,11 +4,27 @@ This processor drops log lines, it can be combined with an if statement to remov
 
 ### Example
 ```hocon
-{  
-  drop: {  
-    config: {  
-      percentage: "100"
+{
+  "steps": [
+    {
+      "if": {
+        "condition": {
+          "hasValue": {
+            "field": "value",
+            "possibleValues": [
+              "value"
+            ]
+          }
+        },
+        "then": [
+          {
+            "drop": {
+              "config": {}
+            }
+          }
+        ]
+      }
     }
-  }
+  ]
 }
 ```
