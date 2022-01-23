@@ -29,7 +29,7 @@ This processor enriches the document with geoIp data based on the [Max Mind](htt
 {
   "steps": [
     {
-      "geoIP": {
+      "geoIp": {
         "config": {
           "sourceField": "ip",
           "targetField": "geoip",
