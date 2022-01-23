@@ -3,13 +3,6 @@ Using this processor you can add a field to the document, this field can have da
 * path (the path to the field to add, doted fqdn) (required)
 * value (required)
 
-### Log Sample
-```hocon
-{
-"the_date": "20/6/2021",
-"the_time": "17:34"
-}
-```
 
 ### Examples
 ```hocon
