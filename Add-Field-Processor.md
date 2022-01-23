@@ -2,6 +2,7 @@
 Using this processor you can add a field to the document, this field can be made up of data from other fields using the[Template](https://github.com/logzio/sawmill/wiki/Sawmill-Pipeline#templates) feature.  It can also be used to "replace" a field value.
 * path (the path to the field to add, doted fqdn) (required)
 * value (required)
+### Log Sample
 ```hocon
 {
 "the_date": "20/6/2021",
