@@ -4,11 +4,15 @@ This processor will lowercase all the values in a field.
 
 ### Example
 ```hocon
-{  
-  lowerCase: {  
-    config: {  
-      field: "parsed_json_key"
+{
+  "steps": [
+    {
+      "lowerCase": {
+        "config": {
+          "field": "parsed_json_key"
+        }
+      }
     }
-  }
+  ]
 }
 ```
