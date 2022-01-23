@@ -9,27 +9,38 @@ This processor parses a date field and outputs the date to the "targetField" in 
 ### Example
 ```hocon
 {
-  date: {
-    config: {
-      field: "timestamp"
-      targetField: "timestamp"
-      formats: ["ISO8601"]
+  "steps": [
+    {
+      "date": {
+        "config": {
+          "field": "timestamp",
+          "targetField": "timestamp",
+          "timeZone": "UTC",
+          "formats": [
+            "ISO8601"
+          ]
+        }
+      }
     }
-  }
+  ]
 }
 ```
 ```hocon
-{  
-  date: {  
-    config: {  
-      field: "timestamp"
-      targetField: "@timestamp"
-      timeZone: "Europe/Paris"
-      formats: [  
-        "MMMM dd.... yyyy hh:mm:ss a 'CEST'\"",
-        "\"MMMM  d.... yyyy hh:mm:ss a 'CEST'\"",
-        "\"MMMM d.... yyyy hh:mm:ss a 'CEST'"
-      ]
+{
+  "steps": [
+    {
+      "date": {
+        "config": {
+          "field": "timestamp",
+          "targetField": "@timestamp",
+          "timeZone": "Europe/Paris",
+          "formats": [
+            "MMMM dd.... yyyy hh:mm:ss a 'CEST'",
+            "MMMM  d.... yyyy hh:mm:ss a 'CEST'",
+            "MMMM d.... yyyy hh:mm:ss a 'CEST'"
+          ]
+        }
+      }
     }
-  }
+  ]
 }
