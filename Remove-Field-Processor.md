@@ -5,20 +5,31 @@ This processor allows you to delete a single field(path) or an array of multiple
 
 ### Examples
 ```hocon
-{  
-  removeField: {  
-    config: {  
-      path: "Message"
+{
+  "steps": [
+    {
+      "removeField": {
+        "config": {
+          "path": "message"
+        }
+      }
     }
-  }
+  ]
 }
 ```
 ```hocon
-{  
-  removeField: {  
-    config: {  
-      fields: [ "full_timestamp", "timestamp"]
+{
+  "steps": [
+    {
+      "removeField": {
+        "config": {
+          "fields": [
+            "full_timestamp",
+            "timestamp"
+          ]
+        }
+      }
     }
-  }
+  ]
 }
 ```
