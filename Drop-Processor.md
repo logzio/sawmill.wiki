@@ -10,7 +10,7 @@ This processor drops log lines, it can be combined with an if statement to remov
       "if": {
         "condition": {
           "hasValue": {
-            "field": "value",
+            "field": "field_name",
             "possibleValues": [
               "value"
             ]
