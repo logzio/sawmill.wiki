@@ -1,5 +1,5 @@
 # Convert [convert] 
-This processor will convert the format of a field or fields to a different type.  
+This processor will convert the format of a field/s to a different type.  
 Must provide exactly one of path or paths:
 * path
 * paths - a list of strings representing paths. (optional - either use path or paths depending on if you want to convert multiple values or one)
@@ -26,7 +26,7 @@ Must provide exactly one of path or paths:
     {
       "convert": {
         "config": {
-          "path": [
+          "paths": [
             "json.account_uri",
             "json.exit_code",
             "json.group",
