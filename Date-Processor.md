@@ -1,5 +1,8 @@
 # Date [date]
 This processor parses a date field and outputs the date to the "targetField" in a format that elasticsearch supports.
+
+Date parsing should always have an existing targetField which is already mapped as a date or it should be a new field.
+
 * field
 * targetField (default = @timestamp  **optional**)
 * formats - An array, one of these: https://docs.oracle.com/javase/8/docs/api/java/time/format/DateTimeFormatter.html
