@@ -14,8 +14,7 @@ This processor parses a date field and outputs the date to the "targetField" in 
       "date": {
         "config": {
           "field": "timestamp",
-          "targetField": "timestamp",
-          "timeZone": "UTC",
+          "targetField": "@timestamp",
           "formats": [
             "ISO8601"
           ]
