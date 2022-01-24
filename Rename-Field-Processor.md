@@ -11,7 +11,7 @@ Alternatively:
 {  
   rename: {  
     config: {  
-      from: "log"
+      from: "log",
       to: "message"
     }
   }
@@ -22,8 +22,8 @@ Or:
 {
   rename: {
     config.renames: {
-      log: "message"
-      OtherField: "NewOtherField"
+      log: "message",
+      time: "timestamp"
     }
   }
 }
