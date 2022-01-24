@@ -14,7 +14,7 @@ This processor allows you to extract fields from a string field using GROK expre
                 "config": {
                     "field": "message",
                     "patterns": [
-                        "^%{TIMESTAMP_ISO8601:time} %{LOGLEVEL:logLevel} %{GREEDYDATA:logMessage}$"
+                        "^%{TIMESTAMP_ISO8601:timestamp} %{LOGLEVEL:logLevel} %{GREEDYDATA:logMessage}$"
                     ]
                 }
             }
