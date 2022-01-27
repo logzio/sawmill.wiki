@@ -4,10 +4,12 @@ This processor will uppercase all the values in a field.
 
 ### Example:
 ```hocon
-{  
-  upperCase: {  
-    config: {  
-      fields: ["level", "username"]
+{
+  "steps": [{
+    "upperCase": {
+      "config": {
+        "fields": ["level", "username"]
+      }
     }
-  }
+  }]
 }
