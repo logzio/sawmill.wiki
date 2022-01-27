@@ -1,15 +1,19 @@
 # If Statement
-has following structure:
+has the following structure:
 ```hocon
-{  
-  if: {  
-    condition: {  
-      <condition or operator>
+{
+  "steps": [
+  {  
+  "if": {  
+    "condition": {  
+      <"condition" or "operator">
       },
-      then: [{<processor or statement>}, {<processor or statement>}]
-      else: [{<processor or statement>}, {<processor or statement>}]         
+      "then": [{<"processor" or "statement">}, {<"processor" or "statement">}]
+      "else": [{<"processor" or "statement">}, {<"processor" or "statement">}]         
     }
   }
+}
+  ]
 }
 ```
 * [Operators](https://github.com/logzio/sawmill/wiki/Operators)
