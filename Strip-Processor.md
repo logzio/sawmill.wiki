@@ -8,7 +8,7 @@ This processor will remove whitespace characters before and after the value of a
   "steps": [{
     "strip": {
       "config": {
-        "field": ["message"]
+        "fields": ["message"]
       }
     }
   }]
