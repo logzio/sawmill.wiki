@@ -5,11 +5,13 @@ This processor removes dots from field names.  By default, it replaces the dots 
 * separator [default "_"]
 
 ```hocon
-{  
-  deDot: {  
-    config: {  
-      separator: "_"
+{
+  "steps": [{
+    "deDot": {
+      "config": {
+        "separator": "_"
+      }
     }
-  }
+  }]
 }
 ```
