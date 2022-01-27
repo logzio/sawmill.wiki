@@ -5,14 +5,15 @@
     "if": {
       "condition": {
         "not": [{
-            <condition>
+            <"condition" >
           },
           {
-            <condition>
+            <"condition">
           }
         ]
       }
-    }
+    },
+    "then": [{<processor or statement>}]
   }]
 }
 ```
