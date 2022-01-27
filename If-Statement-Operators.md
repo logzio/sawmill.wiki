@@ -6,7 +6,7 @@ has the following structure:
   {  
   "if": {  
     "condition": {  
-      <condition" or "operator>
+      <condition" or operator>
       },
       "then": [{<processor or statement>}, {<processor or statement>}]
       "else": [{<processor or statement>}, {<processor or statement>}]         
