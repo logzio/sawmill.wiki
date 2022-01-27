@@ -8,11 +8,13 @@ This processor allows you to add decode a url field.
 
 ### Example
 ```hocon
-{  
-  urlDecode: {  
-    config: {  
-      field: message
+{
+  "steps": [{
+    "urlDecode": {
+      "config": {
+        "field":"message"
+      }
     }
-  }
+  }]
 }
 ```
