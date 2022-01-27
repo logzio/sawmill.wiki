@@ -6,8 +6,7 @@
       "condition": {
         "and": [{
             <condition>
-          }],
-           "and":[
+          },
           {
             <condition>
           }
