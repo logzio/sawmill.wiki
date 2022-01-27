@@ -8,23 +8,28 @@ Alternatively:
 
 ### Example
 ```hocon
-{  
-  rename: {  
-    config: {  
-      from: "log",
-      to: "message"
+{
+  "steps": [{
+    "rename": {
+      "config": {
+        "from": "log",
+        "to": "message"
+      }
     }
-  }
+  }]
 }
 ```
 Or:
+
 ```hocon
 {
-  rename: {
-    config.renames: {
-      log: "message",
-      time: "timestamp"
+  "steps": [{
+    "rename": {
+      "config.renames": {
+        "log": "message",
+        "time": "timestamp"
+      }
     }
-  }
+  }]
 }
- 
+```
