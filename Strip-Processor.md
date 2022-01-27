@@ -4,11 +4,13 @@ This processor will remove whitespace characters before and after the value of a
 
 ### Example
 ```hocon
-{  
-  strip: {  
-    config: {  
-      fields: ["message"]
+{
+  "steps": [{
+    "strip": {
+      "config": {
+        "field": ["message"]
+      }
     }
-  }
+  }]
 }
 ```
