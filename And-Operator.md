@@ -1,10 +1,24 @@
 # and [array]
 ```hocon
 {
-  if: {
-    condition: {
-      and: [{<condition>}, {<condition>}]
-    }
-  }
+  "steps": [{
+    "if": {
+      "condition": {
+        "and": [{
+            <condition>
+          }],
+           "and":[
+          {
+            <condition>
+          }
+        ]
+      }
+    },
+    "then": [
+      {
+        <processor or statement>
+      }
+    ]
+  }]
 }
 ``` 
