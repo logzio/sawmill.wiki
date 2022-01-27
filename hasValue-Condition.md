@@ -11,7 +11,7 @@ The condition checks if a field has a value.
       "if": {
         "condition": {
           "hasValue": {
-            "path": "field_name",
+            "field": "field_name",
             "possibleValues": ["value1", "value2"]
           }
         }
