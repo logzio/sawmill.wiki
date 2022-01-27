@@ -5,10 +5,23 @@ In condition is used to find a value in a field that is an array (like tags)
 
 ### Example
 ```hocon
-{  
-  in: {  
-    path: "tags"
-    value: "_jsonparsefailure"
-  }
+{
+  "steps": [
+    {
+      "if": {
+        "condition": {
+          "in": {
+            "path": "field_name",
+            "value": "value"
+          }
+        }
+      }
+    },
+    "then": [
+      {
+        <processor or statement>
+      }
+    ]
+  ]
 }
 ```
