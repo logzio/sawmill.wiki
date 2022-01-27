@@ -6,6 +6,12 @@ This processor allows you to extract fields from a string field using GROK expre
 * ignoreMissing [boolean default = true means that if the field is missing this is considered successful] (optional)
 
 ### Examples
+
+Log sample
+```hocon
+2021-06-21T20:19:40.45+01:00 DEBUG This should be a log sample
+```
+
 ```hocon
 {
     "steps": [
@@ -22,6 +28,12 @@ This processor allows you to extract fields from a string field using GROK expre
     ]
 }
 ```
+Log sample
+
+```hocon
+128.39.24.23 - - [25/Dec/2021:12:16:50 +0000] "GET /category/electronics HTTP/1.1" 200 61 "/category/finance" "Mozilla/5.0 (compatible; MSIE 9.0; Windows NT 6.1; Trident/5.0)"
+```
+
 ```hocon
 {
   "steps": [
@@ -29,14 +41,11 @@ This processor allows you to extract fields from a string field using GROK expre
       "grok": {
         "config": {
           "field": "message",
-          "overwrite": [
-            "message"
-          ],
           "patterns": [
-             "(%{IPORHOST:client_ip}|-) %{USER:ident} %{USER:auth} \\[%{HTTPDATE:timestamp}\\] \\\"(?:%{WORD:verb} %{NOTSPACE:request}(?: HTTP/%{NUMBER:httpversion:float})?|%{DATA:rawrequest})\\\" %{NUMBER:response:int} (?:%{NUMBER:bytes:float}|-) B %{DATA:thread} %{NUMBER:response_time:float} ms %{DATA:servername} %{DATA:client_id:int}(\\;%{NOTSPACE})? %{DATA:device_id} %{DATA}"
+            "^%{IP:ip} - - \\[%{HTTPDATE:timestamp}\\] \"%{WORD:verb} %{DATA:request}\" %{NUMBER:status} %{NUMBER:bytes} \"%{DATA:referrer}\"%{DATA}\\(%{WORD};%{DATA}; %{WORD:os}"
+          ]
         }
       }
     }
-  ]
-}
+  ]}
 ```
