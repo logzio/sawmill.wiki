@@ -5,10 +5,23 @@ The condition checks if a field has a value.
 
 ### Example
 ```hocon
-{  
-  hasValue: {  
-    field: "client_ip"
-    possibleValues: ["None", ""]
-  }
+{
+  "steps": [
+    {
+      "if": {
+        "condition": {
+          "hasValue": {
+            "path": "field_name",
+            "possibleValues": ["value1", "value2"]
+          }
+        }
+      }
+    },
+    "then": [
+      {
+        <processor or statement>
+      }
+    ]
+  ]
 }
 ```
