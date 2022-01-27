@@ -5,12 +5,14 @@ This processor will split a string field into an array of values.  So if a strin
 
 ### Example
 ```hocon
-{  
-  split: {  
-    config: {  
-      field: "xFor"
-      separator: ","
+{
+  "steps": [{
+    "split": {
+      "config": {
+        "field": "xFor",
+        "separator": ","
+      }
     }
-  }
+  }]
 }
 ```
