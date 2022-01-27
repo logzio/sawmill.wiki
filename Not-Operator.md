@@ -5,10 +5,10 @@
     "if": {
       "condition": {
         "not": [{
-            <"condition" >
+            <condition>
           },
           {
-            <"condition">
+            <condition>
           }
         ]
       }
