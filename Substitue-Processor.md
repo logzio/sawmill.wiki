@@ -10,25 +10,48 @@ This processor allows you to search a field for a value based on a regex and the
 ### Examples
 
 ```
-{  
-  gsub: {  
-    config: {  
-      field: "kv"
-      pattern: "dst-xlated ip"
-      replacement: "dst-xlated_ip"
+{
+  "steps": [
+    {
+      "gsub": {
+        "config": {
+          "field": "kv",
+          "pattren": "dst-xlated ip",
+          "replacement": "dst-xlated_ip"
+        }
+      }
     }
-  }
+  ]
 }
 ```
 
 ```
-{  
-  gsub: {  
-    config: {  
-      field: "parsed_json_key"
-      pattern: "[\\s/\\\\?#-\\.]"
-      replacement: "_"
+{
+  "steps": [
+    {
+      "gsub": {
+        "config": {
+          "field": "parsed_json_key",
+          "pattren": "[\\s/\\\\?#-\\.]",
+          "replacement": "_"
+        }
+      }
     }
-  }
+  ]
+}
+```
+```
+{
+  "steps": [
+    {
+      "gsub": {
+        "config": {
+          "field": "message",
+          "pattren": "\\\\",
+          "replacement": ""
+        }
+      }
+    }
+  ]
 }
 ```
