@@ -8,18 +8,24 @@ The condition can be used to check if a value is grater/smaller then, or a value
 
 ### Examples
 ```hocon
-{  
-  mathComparator: {  
-    field: "iis.sc_status"
-    gte: 500
-  }
+{
+  "steps": [
+    {
+      "if": {
+        "condition": {
+          "mathComparator": {
+            "field": "field_name",
+            "gte":"value",
+            "lte":"value"
+          }
+        }
+      }
+    },
+    "then": [
+      {
+        <processor or statement>
+      }
+    ]
+  ]
 }
 ```
-```hocon
-{  
-  mathComparator: {  
-    field: "lat"
-    gte: -90
-    lte: 90
-  }
-}
