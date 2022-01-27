@@ -7,20 +7,25 @@ The condition works on string fields only.
 
 ### Examples
 ```hocon
-{  
-  matchRegex: {  
-    field: "syslog5424_proc"
-    regex: "APP"
-    caseInsensitive: true
-    matchPartOfValue: true
-  }
-}
-```
-```hocon
-{  
-  matchRegex: {  
-    field: "message"
-    regex: "^\\{"
-  }
+{
+  "steps": [
+    {
+      "if": {
+        "condition": {
+          "matchRegex": {
+            "field": "field_name",
+            "regex": "^value",
+            "caseInsensitive":"true",
+            "matchPartOfValue":"true"
+          }
+        }
+      }
+    },
+    "then": [
+      {
+        <processor or statement>
+      }
+    ]
+  ]
 }
 ```
