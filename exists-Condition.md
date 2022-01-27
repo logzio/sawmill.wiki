@@ -3,9 +3,22 @@
 
 ### Example
 ```hocon
-{  
-  exists: {  
-    field: "type"
-  }
+{
+  "steps": [
+    {
+      "if": {
+        "condition": {
+          "exists": {
+            "field": "field_name"
+          }
+        }
+      }
+    },
+    "then": [
+      {
+        <processor or statement>
+      }
+    ]
+  ]
 }
 ```
