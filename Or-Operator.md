@@ -12,7 +12,12 @@
           }
         ]
       }
-    }
+    },
+    "then": [
+      {
+        <processor or statement>
+      }
+    ]
   }]
 }
 ```
