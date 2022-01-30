@@ -1,4 +1,26 @@
 # Additional Commands
+
+### onSuccess [boolean]
+The onSucess will work only if the <processor or statement> was successfully done. Then we'd like to add something more on top of that - we will use the onSucess Additional Commands.
+
+```hocon
+{
+  "steps": [{
+  <processor or statement>,
+    "OnSuccess": [
+      {
+        <processor or statement>
+      }
+    ]
+  }]
+}
+```
+
+
+
+
+
+
 ### stopOnFailure [boolean]
 
 * false - (default) The pipeline will continue through the steps even if there is a processor failure.
