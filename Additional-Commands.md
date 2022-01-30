@@ -1,7 +1,7 @@
 # Additional Commands
 
 ### onSuccess [boolean]
-The onSucess will work only if the <processor or statement> was successfully done. Then we'd like to add something more on top of that - we will use the onSucess Additional Commands.
+The onSuccess command works if the processor parsed successfully. It allows performing further processing.
 
 ```hocon
 {
