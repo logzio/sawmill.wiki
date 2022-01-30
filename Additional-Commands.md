@@ -16,7 +16,7 @@ The onSucess will work only if the <processor or statement> was successfully don
 }
 ```
 
-### onFailure
+### onFailure [boolean]
 The onFailure will work only if the <processor or statement> was unsuccessfully done. Then we'd like to add something more on top of that - we will use the onFailure Additional Commands.
 
 ```hocon
