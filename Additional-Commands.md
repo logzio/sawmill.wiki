@@ -7,7 +7,7 @@ The onSucess will work only if the <processor or statement> was successfully don
 {
   "steps": [{
   <processor or statement>,
-    "OnSuccess": [
+    "onSuccess": [
       {
         <processor or statement>
       }
