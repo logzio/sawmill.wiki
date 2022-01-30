@@ -39,11 +39,11 @@ The onFailure will work only if the <processor or statement> was unsuccessfully 
 * true - The pipeline will stop processing at the first processor that has a failure.
 ```hocon
 {  
-  steps:[  
+  "steps":[  
     {<processor or statement>},
     {<processor or statement>},
     {<processor or statement>}
   ],
-  stopOnFailure:true
+  "stopOnFailure":"true"
 }
 ```
