@@ -44,6 +44,6 @@ The onFailure command works if the processor failed to parse. It allows performi
     {<processor or statement>},
     {<processor or statement>}
   ],
-  "stopOnFailure":"true"
+  "stopOnFailure":true
 }
 ```
