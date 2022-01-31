@@ -78,10 +78,11 @@ onFailure should be an array under the config of the processor or statement.
         },
         "onFailure": [
           {
-            "addField": {
+            "addTag": {
               "config": {
-                "path": "failed_to_parse_grok",
-                "value": "true"
+                "tags": [
+                  "failed_to_parse_grok"
+                ]
               }
             }
           }
