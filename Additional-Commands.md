@@ -2,6 +2,7 @@
 
 ### onSuccess [boolean]
 The onSuccess command works if the processor parsed successfully. It allows performing further processing.
+onSuccess should be an array under the config of the  <processor or statement>.
 
 ```hocon
 {
@@ -16,8 +17,38 @@ The onSuccess command works if the processor parsed successfully. It allows perf
 }
 ```
 
+###Exmple:
+```hocon
+{
+  "steps": [
+    {
+      "grok": {
+        "config": {
+          "field": "message",
+          "patterns": [
+            "^%{TIMESTAMP_ISO8601:timestamp} %{LOGLEVEL:logLevel} %{GREEDYDATA:logMessage}$"
+          ]
+        },
+        "onSuccess": [
+          {
+            "addTag": {
+              "config": {
+                "tags": [
+                  "grok_parsing_works"
+                ]
+              }
+            }
+          }
+        ]
+      }
+    }
+  ]
+}
+```
+
 ### onFailure [boolean]
 The onFailure command works if the processor failed to parse. It allows performing further processing.
+onFailure should be an array under the config of the  <processor or statement>.
 
 ```hocon
 {
@@ -31,7 +62,33 @@ The onFailure command works if the processor failed to parse. It allows performi
   }]
 }
 ```
-
+##Exmple
+```hocon
+{
+  "steps": [
+    {
+      "grok": {
+        "config": {
+          "field": "message",
+          "patterns": [
+            "^%{TIMESTAMP_ISO8601:timestamp} %{LOGLEVEL:logLevel} %{GREEDYDATA:logMessage}$"
+          ]
+        },
+        "onFailure": [
+          {
+            "addField": {
+              "config": {
+                "path": "failed_to_parse_grok",
+                "value": "true"
+              }
+            }
+          }
+        ]
+      }
+    }
+  ]
+}
+```
 
 ### stopOnFailure [boolean]
 
