@@ -2,6 +2,7 @@
 
 ### onSuccess [boolean]
 The onSuccess command works if the processor parsed successfully. It allows performing further processing.
+
 onSuccess should be an array under the config of the  <processor or statement>.
 
 ```hocon
@@ -48,6 +49,7 @@ onSuccess should be an array under the config of the  <processor or statement>.
 
 ### onFailure [boolean]
 The onFailure command works if the processor failed to parse. It allows performing further processing.
+
 onFailure should be an array under the config of the  <processor or statement>.
 
 ```hocon
