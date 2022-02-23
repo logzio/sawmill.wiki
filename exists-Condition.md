@@ -11,14 +11,15 @@
           "exists": {
             "field": "field_name"
           }
-        }
+        },
+        "then": [
+          {
+            "<processoror statement>"
+          }
+        ]
       }
-    },
-    "then": [
-      {
-        <processor or statement>
-      }
-    ]
+    }
   ]
+}
 }
 ```
