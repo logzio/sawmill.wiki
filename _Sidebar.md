@@ -6,6 +6,7 @@
     * [AhoCorasick Processor](https://github.com/logzio/sawmill/wiki/AhoCorasick-Processor) 
     * [Anonymize Processor](https://github.com/logzio/sawmill/wiki/Anonymize-Processor) 
     * [Append List Processor](https://github.com/logzio/sawmill/wiki/Append-List-Processor)
+    * [Arrays Intersect Processor](https://github.com/logzio/sawmill/wiki/Arrays-Intersect-Processor)
     * [Convert Processor](https://github.com/logzio/sawmill/wiki/Convert-Processor)   
     * [CSV Processor](https://github.com/logzio/sawmill/wiki/CSV-Processor)         
     * [Date Processor](https://github.com/logzio/sawmill/wiki/Date-Processor)     
