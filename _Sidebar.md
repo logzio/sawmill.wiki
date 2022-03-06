@@ -11,6 +11,7 @@
     * [CSV Processor](https://github.com/logzio/sawmill/wiki/CSV-Processor)         
     * [Date Processor](https://github.com/logzio/sawmill/wiki/Date-Processor)     
     * [Drop Processor](https://github.com/logzio/sawmill/wiki/Drop-Processor) 
+    * [ExternalMappingSourceProcessor](https://github.com/logzio/sawmill/wiki/ExternalMappingSourceProcessor)
     * [GeoIP Processor](https://github.com/logzio/sawmill/wiki/GeoIp-Processor)
     * [Grok Processor](https://github.com/logzio/sawmill/wiki/Grok-Processor) 	
     * [JSON Processor](https://github.com/logzio/sawmill/wiki/JSON-Processor)		
