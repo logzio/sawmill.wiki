@@ -1,0 +1,42 @@
+# ExternalMappingSourceProcessor [externalMapping]
+
+This processor is similar to [Translate](https://github.com/logzio/sawmill/wiki/Translate-Processor) as it's used to map one field's value to one or multiple values of the target field. Unlike Translate, it's using external mapping (dictionary) accessible by URL that should be provided via configurations. External mapping is loaded using HTTP GET request to provided URL and cached internally. Internal copy is refreshed once in a defined period (60 sec by default).
+
+* sourceField
+* targetField
+* mappingSourceUrl
+* mappingRefreshPeriodInMillis (default: 60000)
+
+* externalMappingConnectTimeout (default 5000)
+* externalMappingReadTimeout (default: 10000)
+
+_It's possible to disable periodic mapping refresh by setting mappingRefreshPeriodInMillis to -1_
+
+## Example
+
+```
+{
+    "steps": [
+        {
+            "externalMapping": {
+                "config": {
+                    "sourceField": "author",
+                    "targetField": "books",
+                    "mappingSourceUrl": "http://localhost:8080/books"
+                }
+            }
+        }
+    ]
+}
+```
+
+## Mapping File Example
+
+To use this processor, an external mapping should be provided in `.properties` format (key-value pairs delimited by `=` sign)
+
+```
+Charles Dickens = Oliver Twist, A Christmas Carol, The Chimes
+Jack London = White Fang, Martin Eden
+Ernest Hemingway = For Whom the Bell Tolls, A Farewell to Arms, The Old Man and the Sea
+Jack London = The Sea Wolf
+```
