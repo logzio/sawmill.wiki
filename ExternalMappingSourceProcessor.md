@@ -1,6 +1,6 @@
 # ExternalMappingSourceProcessor [externalMapping]
 
-This processor is similar to [Translate](https://github.com/logzio/sawmill/wiki/Translate-Processor) as it's used to map one field's value to one or multiple values of the target field. Unlike Translate, it's using external mapping (dictionary) accessible by URL that should be provided via configurations. External mapping is loaded using HTTP GET request to provided URL and cached internally. Internal copy is refreshed once in a defined period (60 sec by default).
+This processor is similar to [Translate](https://github.com/logzio/sawmill/wiki/Translate-Processor) as it's used to map one field's value to one or multiple values of the target field. Unlike Translate, it uses an external mapping (dictionary) accessible by URL that should be provided via configurations. External mapping is loaded using HTTP GET request to provided URL and cached internally. Internal copy is refreshed once in a defined period (60 sec by default).
 
 * sourceField
 * targetField
