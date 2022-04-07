@@ -1,9 +1,26 @@
 # Json [json]
 This processor parses a JSON string into a JSON object.
+You can parse every field that comes as json in your log.
 * field
 * targetField (optional)
 
 ### Example
+
+```hocon
+{
+  "steps": [
+    {
+      "json": {
+        "config": {
+          "field": "message"
+        }
+      }
+    }
+  ]
+}
+```
+
+
 ```hocon
 {
   "steps": [
