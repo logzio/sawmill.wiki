@@ -25,7 +25,7 @@ Or:
 {
   "steps": [{
     "rename": {
-      "config.renames": {
+      "config": {
         "log": "message",
         "time": "timestamp"
       }
