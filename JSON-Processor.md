@@ -1,6 +1,7 @@
 # Json [json]
 This processor parses a JSON string into a JSON object.
-You can parse every field that comes as json in your log.
+
+You can parse every field that comes as JSON in your log.
 * field
 * targetField (optional)
 
