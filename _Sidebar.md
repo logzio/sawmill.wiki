@@ -24,6 +24,7 @@
     * [Split Processor](https://github.com/logzio/sawmill/wiki/Split-Processor)   
     * [Strip Processor](https://github.com/logzio/sawmill/wiki/Strip-Processor)   
     * [Substitue Processor](https://github.com/logzio/sawmill/wiki/Substitue-Processor)   
+    * [Substring Processor](https://github.com/logzio/sawmill/wiki/Substring-Processor)   
     * [Translate Processor](https://github.com/logzio/sawmill/wiki/Translate-Processor)   
     * [UpperCase Processor](https://github.com/logzio/sawmill/wiki/UpperCase-Processor)   
     * [User Agent Processor](https://github.com/logzio/sawmill/wiki/User-Agent-Processor)
