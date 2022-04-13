@@ -5,7 +5,7 @@ This processor allows you to extract fields from a string which is in a key=valu
 * includeKeys - [array] (optional - but recommended)
 * excludeKeys - [array] (optional)
 * trim (optional)
-* trimKey (optional)
+* trimKey (optional) - remove key from the value 
 * valueSplit (optional - default is = )
 * fieldSplit (optional - default is " ")
 * allowDuplicateValues (optional = default false)
