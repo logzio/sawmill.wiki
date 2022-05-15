@@ -15,6 +15,7 @@ This processor allows you to extract fields from a string that is in a CSV forma
   "steps": [
     {
       "csv": {
+          "config":{
         "field": "message",
         "separator": "/t",
         "columns": [
@@ -29,6 +30,7 @@ This processor allows you to extract fields from a string that is in a CSV forma
         "autoGenerateColumnNames": "false"
       }
     }
+}
   ]
 }
 ```
