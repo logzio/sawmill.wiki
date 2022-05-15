@@ -15,22 +15,27 @@ This processor allows you to extract fields from a string that is in a CSV forma
   "steps": [
     {
       "csv": {
-          "config":{
-        "field": "message",
-        "separator": "/t",
-        "columns": [
-          "Shipment",
-          "OrderDT",
-          "PrintDT",
-          "ShipDT",
-          "Commitment",
-          "DelvDate"
-        ],
-        "skipEmptyColumns": "false",
-        "autoGenerateColumnNames": "false"
+        "config": {
+          "field": "message",
+          "separator": ",",
+          "columns": [
+            "id",
+            "account_id",
+            "current_account_id",
+            "username",
+            "full_name",
+            "password",
+            "created",
+            "is_admin",
+            "kibana_theme",
+            "last_activity_date",
+            "salesforce_contact_id",
+            "hide_kibana_tool_tip",
+            "login_account_by_system_mode"
+          ]
+        }
       }
     }
-}
   ]
 }
 ```
