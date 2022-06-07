@@ -1,6 +1,6 @@
 # Additional Commands
 
-### onSuccess [boolean]
+# onSuccess [boolean]
 The onSuccess command works if the processor parsed successfully. It allows performing further processing.
 
 onSuccess should be an array under the config of the processor or statement.
@@ -18,7 +18,7 @@ onSuccess should be an array under the config of the processor or statement.
 }
 ```
 
-###Exmple:
+### Example:
 ```hocon
 {
   "steps": [
@@ -47,7 +47,7 @@ onSuccess should be an array under the config of the processor or statement.
 }
 ```
 
-### onFailure [boolean]
+# onFailure [boolean]
 The onFailure command works if the processor failed to parse. It allows performing further processing.
 
 onFailure should be an array under the config of the processor or statement.
@@ -64,7 +64,7 @@ onFailure should be an array under the config of the processor or statement.
   }]
 }
 ```
-##Exmple
+## Example
 ```hocon
 {
   "steps": [
@@ -93,10 +93,32 @@ onFailure should be an array under the config of the processor or statement.
 }
 ```
 
-### stopOnFailure [boolean]
+# dateTemplate
+Sometimes the timestamp field is missing info (such as year), so the [date processor](https://github.com/logzio/sawmill/wiki/Date-Processor) can't parse it correctly.
+In order to add that missing info, you can use dateTemplate to add relevant info from the date value at the moment, to the log.
+
+## Example
+```hocon
+{
+  "steps": [
+    {
+      "addField": {
+        "config": {
+          "path": "timestamp",
+          "value": "{{#dateTemplate}}yyyy{{/dateTemplate}} {{timestamp}}"
+        }
+      }
+    }
+  ]
+}
+```
+
+# stopOnFailure [boolean]
 
 * false - (default) The pipeline will continue through the steps even if there is a processor failure.
 * true - The pipeline will stop processing at the first processor that has a failure.
+
+## Example
 ```hocon
 {  
   "steps":[  
