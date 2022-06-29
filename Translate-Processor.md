@@ -1,9 +1,11 @@
 # Translate [translate]
 This processor allows you to check the value of a field and then add an additional field or overwrite the original field with a new value.  It's a good processor for translating status codes to actual human-readable values. 
-* field
+* field (String values only!)
 * targetField
 * fallback (optional)
 * dictionary [this is a json object with key:values where the key is the original value, and the value is what you want to replace it with] EG
+
+
 
 ### Example
 ```hocon
