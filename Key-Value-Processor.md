@@ -1,11 +1,11 @@
 # Key Value [kv]
-This processor allows you to extract fields from a string which is in a key=value format.  You can specify different characters for the field split and value split to fit your log format. 
+This processor allows you to extract fields from a string that is in a key=value format.  You can specify different characters for the field split and value split to fit your log format. 
 * field
 * targetField
-* includeKeys - [array] (Required)
+* includeKeys - [array] (Required) - all the fields you need to extract.
 * excludeKeys - [array] (optional)
-* trim (optional)
-* trimKey (optional) - removes key from the value 
+* trim (optional) - removes key from the value 
+* trimKey (optional) - 
 * valueSplit (optional - default is = )
 * fieldSplit (optional - default is " ")
 * allowDuplicateValues (optional = default false)
@@ -19,7 +19,7 @@ This processor allows you to extract fields from a string which is in a key=valu
     {
       "kv": {
         "config": {
-          "field": "cont_labels",
+          "field": "message",
           "targetField": "params",
           "fieldSplit": " ",
           "valueSplit": ":",
