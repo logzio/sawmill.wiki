@@ -2,7 +2,7 @@
 This processor allows you to extract fields from a string which is in a key=value format.  You can specify different characters for the field split and value split to fit your log format. 
 * field
 * targetField
-* includeKeys - [array] (optional - but recommended)
+* includeKeys - [array] (Required)
 * excludeKeys - [array] (optional)
 * trim (optional)
 * trimKey (optional) - removes key from the value 
