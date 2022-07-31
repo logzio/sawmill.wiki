@@ -26,3 +26,4 @@
  * [Math Processor](https://github.com/logzio/sawmill/wiki/Drop-Processor)
  * [AhoCorasick Processor](https://github.com/logzio/sawmill/wiki/AhoCorasick-Processor)
  * [XML Processor](https://github.com/logzio/sawmill/wiki/XML-Processor)
+ * [Add Signature Processor](https://github.com/logzio/sawmill/wiki/Add-Signature-Processor)
