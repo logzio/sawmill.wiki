@@ -1,3 +1,5 @@
+### Add Signature [addSignature]
+
 This processor adds a hash signature field representing the document.
 
 * `signatureMode` - possible values: `[FIELDS_NAMES, FIELDS_VALUES, HYBRID]`
