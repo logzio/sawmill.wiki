@@ -50,7 +50,8 @@ This processor allows you to run mathematical functions on one or more fields, a
 
 ```hocon
 {
-  "steps": [{
+  "steps": [
+   {
     "math": {
       "config": {
         "targetField": "message_slot.DispatchDurationMs",
