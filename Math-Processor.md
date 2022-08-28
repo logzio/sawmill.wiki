@@ -35,27 +35,29 @@ This processor allows you to run mathematical functions on one or more fields, a
 
 ```hocon
 {
-	"steps": [{
-		"math": {
-			"config": {
-				"targetField": "message_slot.DispatchDurationMs",
-				"expression": "({{message_slot.DispatchDurationMs}} * 1024) * 1024"
-			}
-		}
-	}]
+  "steps": [
+    {
+      "math": {
+        "config": {
+          "targetField": "SuccessRatio",
+          "expression": "({{message_slot.DispatchDurationMs}} * 1024) * 1024"
+        }
+      }
+    }
+  ]
 }
 ```
 
 ```hocon
 {
-	"steps": [{
-		"math": {
-			"config": {
-				"targetField": "message_slot.DispatchDurationMs",
-				"expression": "({{message_slot.DispatchDurationMs}} / 1024) * ({{lmessage_slot.DispatchDurationMs}} / 1000)"
-			}
-		}
-	}]
+  "steps": [{
+    "math": {
+      "config": {
+        "targetField": "message_slot.DispatchDurationMs",
+        "expression": "({{message_slot.DispatchDurationMs}} / 1024) * ({{lmessage_slot.DispatchDurationMs}} / 1000)"
+      }
+    }
+  }]
 }
 ```
 
