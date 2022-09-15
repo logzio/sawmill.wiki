@@ -16,17 +16,3 @@ This processor allows you to rename fields.  You can rename any field, even a to
   }]
 }
 ```
-Or:
-
-```hocon
-{
-  "steps": [{
-    "rename": {
-      "config": {
-        "log": "message",
-        "time": "timestamp"
-      }
-    }
-  }]
-}
-```
