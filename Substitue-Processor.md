@@ -55,3 +55,17 @@ This processor allows you to search a field for a value based on a regex and the
   ]
 }
 ```
+{
+  "steps": [
+    {
+      "gsub": {
+        "config": {
+          "field": "message",
+          "pattren": "(\\(|\\)|\\[|\\])",
+          "replacement": ""
+        }
+      }
+    }
+  ]
+}
+```
