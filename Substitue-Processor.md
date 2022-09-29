@@ -8,6 +8,8 @@ This processor allows you to search a field for a value based on a regex and the
 * replacement
 
 ### Examples
+
+Removing an array:
 ```
 {
   "steps": [
@@ -23,6 +25,7 @@ This processor allows you to search a field for a value based on a regex and the
   ]
 }
 ```
+Removing slashs
 ```
 {
   "steps": [
@@ -38,6 +41,8 @@ This processor allows you to search a field for a value based on a regex and the
   ]
 }
 ```
+
+Change json_key to "_":
 ```
 {
   "steps": [
