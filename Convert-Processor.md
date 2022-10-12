@@ -3,7 +3,7 @@ This processor will convert the format of a field/s to a different type.
 Must provide exactly one of path or paths:
 * path
 * paths - a list of strings representing paths. (optional - either use path or paths depending on if you want to convert multiple values or one)
-* type - one of [int,long,float,double,string,boolean]
+* type - one of [int,long,double,string,boolean]
 
 ### Examples
 ```hocon
