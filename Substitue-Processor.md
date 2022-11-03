@@ -17,7 +17,7 @@ Removing an array:
       "gsub": {
         "config": {
           "field": "message",
-          "pattren": "(\\(|\\)|\\[|\\])",
+          "pattern": "(\\(|\\)|\\[|\\])",
           "replacement": ""
         }
       }
