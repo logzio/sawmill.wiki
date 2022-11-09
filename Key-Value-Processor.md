@@ -27,7 +27,7 @@ This processor allows you to extract fields from a string that is in a key=value
           "includeKeys":["timestamp","level","msg"]
         }
       }
-    }
+    }}
   ]
 }
 ```
