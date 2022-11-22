@@ -5,9 +5,9 @@
 ### Example
 ```hocon
 {  
-  removeTag: {  
-    config: {  
-      tags: ["_grokparsefailure"]
+  "removeTag": {  
+    "config": {  
+      "tags": ["_grokparsefailure"]
     }
   }
 }
