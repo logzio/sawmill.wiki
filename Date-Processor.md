@@ -10,10 +10,13 @@ Date parsing should always have an existing targetField which is already mapped 
 * outputFormat - one of these: https://docs.oracle.com/javase/8/docs/api/java/time/format/DateTimeFormatter.html
 
 Sawmill PREBUILT date parsing FORMATS:
-*UNIX
-*UNIX_MS
-*IS8601
-*ELASTIC
+
+* UNIX
+* UNIX_MS
+* IS8601
+* ELASTIC
+
+
 
 ### Example
 ```hocon
