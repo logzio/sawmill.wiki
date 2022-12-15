@@ -13,7 +13,7 @@ Sawmill PREBUILT date parsing FORMATS:
 
 * UNIX
 * UNIX_MS
-* IS8601
+* ISO8601
 * ELASTIC
 
 
