@@ -14,14 +14,14 @@ The condition checks if a field has a value.
             "field": "field_name",
             "possibleValues": ["value1", "value2"]
           }
-        }
+        },
+        "then": [
+          {
+            <processor or statement>
+          }
+        ]
       }
-    },
-    "then": [
-      {
-        <processor or statement>
-      }
-    ]
+    }
   ]
 }
 ```
