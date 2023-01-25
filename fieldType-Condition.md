@@ -13,14 +13,14 @@
             "path": "field_name",
             "type":"type"
           }
-        }
+        },
+        "then": [
+          {
+            <processor or statement>
+          }
+        ]
       }
-    },
-    "then": [
-      {
-        <processor or statement>
-      }
-    ]
+    }
   ]
 }
 ```
