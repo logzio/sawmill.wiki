@@ -3,7 +3,7 @@
 * type (One of the following: string,long, double, list, jsonObject)
 
 ### Examples
-```
+```hocon
 {
   "steps": [
     {
