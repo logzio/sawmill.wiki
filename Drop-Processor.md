@@ -28,3 +28,30 @@ This processor drops log lines, it can be combined with an if statement to remov
   ]
 }
 ```
+### Example
+```hocon
+{
+  "steps": [
+    {
+      "if": {
+        "condition": {
+          "hasValue": {
+            "field": "field_name",
+            "possibleValues": [
+              "value"
+            ]
+          }
+        },
+        "then": [
+          {
+            "drop": {
+              "config": {
+"percentage": "20"}
+            }
+          }
+        ]
+      }
+    }
+  ]
+}
+```
