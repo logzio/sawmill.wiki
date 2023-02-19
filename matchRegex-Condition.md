@@ -18,12 +18,9 @@ The condition works on string fields only.
           }
         },
         “then”: [
-          {
-            “addField”: {
-              “config”: {
-              }
-            }
-          }
+        {
+        <processor or statement>
+      }
         ]
       }
     }
