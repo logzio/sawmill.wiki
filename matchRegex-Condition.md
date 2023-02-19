@@ -8,24 +8,25 @@ The condition works on string fields only.
 ### Examples
 ```hocon
 {
-  "steps": [
+  “steps”: [
     {
-      "if": {
-        "condition": {
-          "matchRegex": {
-            "field": "field_name",
-            "regex": "^value",
-            "caseInsensitive":"true",
-            "matchPartOfValue":"true"
+      “if”: {
+        “condition”: {
+          “matchRegex”: {
+            “field”: “message”,
+            “regex”: “^value”
           }
-        }
+        },
+        “then”: [
+          {
+            “addField”: {
+              “config”: {
+              }
+            }
+          }
+        ]
       }
-    },
-    "then": [
-      {
-        <processor or statement>
-      }
-    ]
+    }
   ]
 }
 ```
