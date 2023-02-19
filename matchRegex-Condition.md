@@ -14,7 +14,7 @@ The condition works on string fields only.
           "condition": {
             "matchRegex": {
               "field": "message",
-              "regex": "Start RequestId|INIT_START|END RequestId|REPORT RequestId"
+              "regex": "^value"
             }
           },
           "then": [
