@@ -8,22 +8,22 @@ The condition works on string fields only.
 ### Examples
 ```hocon
 {
-  “steps”: [
-    {
-      “if”: {
-        “condition”: {
-          “matchRegex”: {
-            “field”: “message”,
-            “regex”: “^value”
-          }
-        },
-        “then”: [
-        {
-        <processor or statement>
+    "steps": [
+      {
+        "if": {
+          "condition": {
+            "matchRegex": {
+              "field": "message",
+              "regex": "Start RequestId|INIT_START|END RequestId|REPORT RequestId"
+            }
+          },
+          "then": [
+            {
+              <processor or statement>
+            }
+          ]
+        }
       }
-        ]
-      }
-    }
-  ]
-}
+    ]
+  }
 ```
