@@ -22,7 +22,7 @@
       }
     }
   ]
-}}
+}
 ```
 ### Complex if statements
 ```hocon
