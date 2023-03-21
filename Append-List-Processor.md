@@ -10,10 +10,10 @@ This processor allows you to append additional data to a list (array) field, it 
     {
       "appendList": {
         "config": {
-          "path": "geoip.coordinates",
+          "path": "my_list",
           "values": [
-            "{{geoip.longitude}}",
-            "{{geoip.latitude}}"
+            "{{field1}}",
+            "{{field2}}"
           ]
         }
       }
