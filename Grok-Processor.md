@@ -19,8 +19,9 @@ Log sample
             "grok": {
                 "config": {
                     "field": "message",
+                    "overwrite": ["message"]
                     "patterns": [
-                        "^%{TIMESTAMP_ISO8601:timestamp} %{LOGLEVEL:logLevel} %{GREEDYDATA:logMessage}$"
+                        "^%{TIMESTAMP_ISO8601:timestamp} %{LOGLEVEL:logLevel} %{GREEDYDATA:message}$"
                     ]
                 }
             }
