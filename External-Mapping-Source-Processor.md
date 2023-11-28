@@ -40,3 +40,6 @@ Jack London = White Fang, Martin Eden
 Ernest Hemingway = For Whom the Bell Tolls, A Farewell to Arms, The Old Man and the Sea
 Jack London = The Sea Wolf
 ```
+
+## Upload Mapping File to Logz.io
+To use this processor in Logz.io, [upload a mapping file to Logz.io](https://logz-docs-api.netlify.app/api/#operation/postSawmillMappingFile) to use in your pipeline.
