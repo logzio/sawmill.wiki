@@ -11,13 +11,13 @@
             <condition>
           }
         ]
-      }
-    },
-    "then": [
-      {
-        <processor or statement>
-      }
-    ]
+      },
+      "then": [
+        {
+          <processor or statement>
+        }
+      ]
+    }
   }]
 }
 ``` 
