@@ -15,13 +15,13 @@ In condition is used to find a value in a field that is an array (like tags)
             "value": "value"
           }
         }
-      }
-    },
-    "then": [
-      {
-        <processor or statement>
-      }
-    ]
+      },
+      "then": [
+        {
+          <processor or statement>
+        }
+      ]
+    }
   ]
 }
 ```
