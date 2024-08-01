@@ -14,19 +14,21 @@ Log sample
 
 ```hocon
 {
-    "steps": [
-        {
-            "grok": {
-                "config": {
-                    "field": "message",
-                    "overwrite": ["message"]
-                    "patterns": [
-                        "^%{TIMESTAMP_ISO8601:timestamp} %{LOGLEVEL:logLevel} %{GREEDYDATA:message}$"
-                    ]
-                }
-            }
+  "steps": [
+    {
+      "grok": {
+        "config": {
+          "field": "message",
+          "overwrite": [
+            "message"
+          ],
+          "patterns": [
+            "^%{TIMESTAMP_ISO8601:timestamp} %{LOGLEVEL:logLevel} %{GREEDYDATA:message}$"
+          ]
         }
-    ]
+      }
+    }
+  ]
 }
 ```
 Log sample
@@ -48,5 +50,6 @@ Log sample
         }
       }
     }
-  ]}
+  ]
+}
 ```
