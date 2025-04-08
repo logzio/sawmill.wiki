@@ -56,9 +56,9 @@ Sawmill PREBUILT date parsing FORMATS:
     }
   ]
 }
+### Example using outputFormat
 ```
 ```hocon
-### Example using outputFormat
 {
   "steps": [
     {
