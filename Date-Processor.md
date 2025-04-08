@@ -56,3 +56,22 @@ Sawmill PREBUILT date parsing FORMATS:
     }
   ]
 }
+```
+```hocon
+### Example using outputFormat
+{
+  "steps": [
+    {
+      "date": {
+        "config": {
+          "field": "timestamp",
+          "targetField": "@timestamp",
+          "formats": [
+            "ISO8601"
+          ],
+          "outputFormat ": "UNIX_MS"
+        }
+      }
+    }
+  ]
+}
