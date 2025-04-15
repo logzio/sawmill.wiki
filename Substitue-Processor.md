@@ -33,7 +33,7 @@ Removing slashs
       "gsub": {
         "config": {
           "field": "message",
-          "pattren": "\\\\",
+          "pattern": "\\\\",
           "replacement": ""
         }
       }
