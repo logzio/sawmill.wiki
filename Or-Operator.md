@@ -1,23 +1,26 @@
 #  or [array]
 ```hocon
 {
-  "steps": [{
-    "if": {
-      "condition": {
-        "or": [{
+  "steps": [
+    {
+      "if": {
+        "condition": {
+          "or": [
+            {
             <condition>
-          },
+            },
+            {
+            <condition>
+            }
+          ]
+        },
+        "then": [
           {
-            <condition>
+          <processor or statement>
           }
         ]
       }
-    },
-    "then": [
-      {
-        <processor or statement>
-      }
-    ]
-  }]
+    }
+  ]
 }
 ```
