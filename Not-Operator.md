@@ -1,23 +1,26 @@
 # not [array] 
 ```hocon
 {
-  "steps": [{
-    "if": {
-      "condition": {
-        "not": [{
-            <condition>
-          },
+  "steps": [
+    {
+      "if": {
+        "condition": {
+          "not": [
+            {
+              <condition>
+            },
+            {
+              <condition>
+            }
+          ]
+        },
+        "then": [
           {
-            <condition>
+            <processor or statement>
           }
         ]
       }
-    },
-    "then": [
-      {
-        <processor or statement>
-      }
-    ]
-  }]
+    }
+  ]
 }
 ```
